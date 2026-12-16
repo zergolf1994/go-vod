@@ -147,15 +147,16 @@ SHA-256 hashes for the six archives, the standalone Linux executables `linux` an
 `linux-arm64`, `install.sh`, `install.txt` and the portable `config.json`.
 Real `.env` files, sample media and FFmpeg are excluded.
 
-`.github/workflows/ci.yml` defines native tests on one hosted runner each for
-Linux, Windows and macOS, Linux race tests, and all six cross-builds. These jobs
-do not establish native execution on both CPU architectures for every OS.
-For a `v*` tag the release workflow reuses the CI tests, builds once and
-checks installation, update, rollback and removal on a clean Linux runner
-before publishing the release assets. Optional C-oracle and player probes require their explicit
-environment settings and are not enabled by these workflows.
-Cross-compilation is distinct from native execution; see `docs/verification.md`
-for the evidence collected for this implementation.
+Push a version tag such as `v0.0.1` to run Build & Release. One Linux runner
+cross-compiles the six targets, checks the SHA-256 manifest, runs the Linux
+amd64 binary with `--version` and `--check`, then publishes the assets.
+The manual action accepts an existing tag and checks out that tag for the build.
+Branch pushes and pull requests do not start any workflows.
+
+Run `bash scripts/test-release.sh` after a build for additional packaging checks.
+Use `sudo bash scripts/test-install.sh .build/release` only on a disposable,
+clean Ubuntu amd64 host with systemd. It tests installation, upgrade, rollback
+and removal. See `docs/verification.md` for earlier test results.
 
 ## Compatibility and scope of verification
 

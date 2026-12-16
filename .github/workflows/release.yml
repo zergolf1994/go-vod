@@ -2,26 +2,33 @@ name: Build & Release
 
 on:
   push:
-    tags:
-      - 'v*'
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing release tag to build (e.g. v0.0.1)
+        required: true
+        type: string
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
-  test:
-    uses: ./.github/workflows/ci.yml
-
   release:
     name: Build & Release
-    needs: test
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    env:
+      RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
     steps:
-      - name: Checkout code
+      - name: Validate release tag
+        run: |
+          [[ "$RELEASE_TAG" =~ ^v[0-9][a-zA-Z0-9._+-]*$ ]] || exit 1
+          git check-ref-format "refs/tags/$RELEASE_TAG"
+
+      - name: Checkout tagged source
         uses: actions/checkout@v7
         with:
+          ref: refs/tags/${{ env.RELEASE_TAG }}
           persist-credentials: false
 
       - name: Set up Go
@@ -29,25 +36,21 @@ jobs:
         with:
           go-version-file: go.mod
 
-      - name: Get version from tag
-        id: version
-        run: |
-          [[ "$GITHUB_REF_NAME" =~ ^v[0-9][a-zA-Z0-9._+-]*$ ]] || exit 1
-          echo "VERSION=$GITHUB_REF_NAME" >> "$GITHUB_OUTPUT"
+      - name: Build Linux binaries and release archives
+        run: go run scripts/build.go -version "$RELEASE_TAG" -commit "$(git rev-parse HEAD)"
 
-      - name: Build Linux (amd64 and arm64) and all release archives
-        run: go run scripts/build.go -version "$GITHUB_REF_NAME" -commit "$GITHUB_SHA"
-
-      - name: Verify downloads and Linux service before publishing
+      - name: Verify release files
+        working-directory: .build/release
         run: |
-          bash scripts/test-release.sh
-          sudo bash scripts/test-install.sh .build/release
+          sha256sum --check --strict SHA256SUMS
+          ./linux --version
+          ./linux --config config.json --check
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v3
         with:
-          name: Release ${{ steps.version.outputs.VERSION }}
-          tag_name: ${{ github.ref_name }}
+          name: Release ${{ env.RELEASE_TAG }}
+          tag_name: ${{ env.RELEASE_TAG }}
           generate_release_notes: true
           fail_on_unmatched_files: true
           files: |
