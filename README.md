@@ -101,7 +101,7 @@ The service reads JSON and does not interpret nginx.conf.
 
 ## Linux installation
 
-See [install.txt](install.txt) for the Thai guide. On a Linux host with systemd,
+See [the installation guide](docs/install.th.md) for the Thai guide. On a Linux host with systemd,
 Bash, Python 3, curl, coreutils and util-linux, extract a trusted Linux archive
 and run the following commands from the extracted directory.
 
@@ -112,7 +112,7 @@ curl -fsS http://127.0.0.1:8889/healthz
 
 For a published GitHub Release, `sudo bash ./install.sh` downloads the latest
 build from `zergolf1994/go-vod`. Use `--repo OWNER/NAME` for a fork, or
-`--version v0.2.3` to pin an available tag. The service starts automatically
+`--version v0.0.1` to pin an available tag. The service starts automatically
 and uses `/opt/go-vod/config.json`. Updates preserve it unless you request a
 change. The installer checks the release hashes and ELF architecture, validates
 the configuration as `go-vod` and attempts rollback on startup or health failure.
@@ -132,7 +132,7 @@ Building from source requires Go 1.25.5 or later.
 go test ./...
 go vet ./...
 go test -race ./...
-go run scripts/build.go -version 0.2.3
+go run scripts/build.go -version v0.0.1
 ```
 
 The race detector requires a supported native platform and C compiler; release

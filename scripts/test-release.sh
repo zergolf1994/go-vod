@@ -9,6 +9,7 @@ done
 (cd "$dir" && sha256sum --check --strict SHA256SUMS)
 same() { [[ $(sha256sum < "$1") == "$(sha256sum < "$2")" ]] || fail "mismatch $1 $2"; }
 same configs/standalone.example.json "$dir/config.json"
+same docs/install.th.md "$dir/install.txt"
 bash -n "$dir/install.sh"
 grep -q -- '--uninstall' <<< "$(bash "$dir/install.sh" --help)"
 for args in '--port 65536' '--port 0' '--private --public' '--version ../broken' '--repo a/b/c' '--binary foo --version v1' '--uninstall --port 1234'; do

@@ -95,7 +95,7 @@ func build(version, commit string) error {
 	}
 	defer os.RemoveAll(scratch)
 	var host string
-	for name, src := range map[string]string{"config.json": exampleConfig, "install.sh": "install.sh", "install.txt": "install.txt"} {
+	for name, src := range map[string]string{"config.json": exampleConfig, "install.sh": "install.sh", "install.txt": "docs/install.th.md"} {
 		mode := os.FileMode(0644)
 		if name == "install.sh" {
 			mode = 0755

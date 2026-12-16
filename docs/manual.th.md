@@ -404,7 +404,7 @@ Volume map คำนวณจากเฟรมเสียงที่ decode �
 
 ## รันเป็น service บน Linux
 
-ดู [คู่มือติดตั้ง อัปเดตและถอนการติดตั้ง](../install.txt) ใช้ Linux กับ systemd, Bash, Python 3, curl, coreutils และ util-linux ถ้ามีไฟล์จาก Release ให้แตก archive ลงโฟลเดอร์ใหม่แล้วรันจากที่นั่น
+ดู [คู่มือติดตั้ง อัปเดตและถอนการติดตั้ง](install.th.md) ใช้ Linux กับ systemd, Bash, Python 3, curl, coreutils และ util-linux ถ้ามีไฟล์จาก Release ให้แตก archive ลงโฟลเดอร์ใหม่แล้วรันจากที่นั่น
 
 ```sh
 sudo bash ./install.sh --binary ./go-vod
@@ -413,7 +413,7 @@ curl -fsS http://127.0.0.1:8889/healthz
 sudo journalctl -u go-vod -n 100 --no-pager
 ```
 
-ถ้าใช้ Release สาธารณะที่มีไฟล์ `linux`, `linux-arm64`, `config.json` และ `SHA256SUMS` ให้ใช้ `sudo bash ./install.sh` เพื่อดาวน์โหลดรุ่นล่าสุด หรือเพิ่ม `--version v0.2.3` เพื่อเลือก tag ที่เผยแพร่แล้ว ตัวติดตั้งตรวจไฟล์และสถาปัตยกรรมก่อนเริ่มอัปเดต
+ถ้าใช้ Release สาธารณะที่มีไฟล์ `linux`, `linux-arm64`, `config.json` และ `SHA256SUMS` ให้ใช้ `sudo bash ./install.sh` เพื่อดาวน์โหลดรุ่นล่าสุด หรือเพิ่ม `--version v0.0.1` เพื่อเลือก tag ที่เผยแพร่แล้ว ตัวติดตั้งตรวจไฟล์และสถาปัตยกรรมก่อนเริ่มอัปเดต
 
 ระบบสร้างผู้ใช้ `go-vod` ตรวจ `--check` ด้วยบัญชีนี้ แล้วเริ่ม service และตั้งให้เปิดเมื่อบูต การอัปเดตเก็บ `/opt/go-vod/config.json` เดิมไว้ เว้นแต่ระบุ `--config` หรือสั่งแก้ค่าผ่านตัวเลือก เช่น `--port` หากเริ่มรุ่นใหม่หรือเช็ก `/healthz` ไม่ผ่าน ตัวติดตั้งจะพยายามคืนไฟล์ชุดเดิม
 

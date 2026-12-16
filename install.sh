@@ -31,7 +31,7 @@ fail() { printf 'ERROR: %s\n' "$*" >&2; exit 1; }
 usage() {
     cat <<'HELP'
 go-vod installer for Linux with systemd
-  sudo bash install.sh [--public|--private] [--port 8889] [--version v0.2.3]
+  sudo bash install.sh [--public|--private] [--port 8889] [--version v0.0.1]
   sudo bash install.sh --binary ./go-vod [--config ./config.json] [--prefix /opt/go-vod]
   sudo bash install.sh --uninstall
 
@@ -81,7 +81,7 @@ parse_args() {
                         [[ $2 =~ ^[a-zA-Z0-9_-]+/[a-zA-Z0-9_-][a-zA-Z0-9._-]*$ ]] || fail 'Expected --repo OWNER/NAME.'
                         repo=$2 ;;
                     --version)
-                        [[ $2 =~ ^v[0-9][a-zA-Z0-9._+-]*$ ]] || fail 'Expected a release tag such as v0.2.3.'
+                        [[ $2 =~ ^v[0-9][a-zA-Z0-9._+-]*$ ]] || fail 'Expected a release tag such as v0.0.1.'
                         version=$2 ;;
                 esac
                 shift 2 ;;
