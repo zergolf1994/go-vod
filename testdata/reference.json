@@ -1,0 +1,18 @@
+{
+  "c": {
+    "repository": "https://github.com/vdohide/nginx-vod-module",
+    "commit": "1d1c3b33a442218f603dc47c630b7fb9526fda78",
+    "nginx": "1.26.3",
+    "recipe": "scripts/oracle/Dockerfile"
+  },
+  "fork_review": {
+    "repository": "https://github.com/dio-az/nginx-vod-module",
+    "commit": "c739a51a70a5c64e2f92927f4f401e25f385cac8",
+    "additional_bug_fix_reference": "v1.9.1",
+    "policy": "Bug fixes only; retain C baseline protocols and AES-128"
+  },
+  "fixtures": {
+    "source": "FFmpeg lavfi synthetic sources; see scripts/fixtures.ps1 and Go test helpers",
+    "customer_media": false
+  }
+}

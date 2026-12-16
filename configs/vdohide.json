@@ -1,0 +1,21 @@
+{
+  "listen": "127.0.0.1:8889",
+  "mode": "mapped",
+  "media_root": "/home/files",
+  "mapping_url": "http://127.0.0.1:8888",
+  "segment_duration_ms": 4000,
+  "segment_count_policy": "last_rounded",
+  "manifest_durations": "accurate",
+  "align_keyframes": false,
+  "hls_container": "auto",
+  "iframes": false,
+  "continuous_timestamps": true,
+  "ignore_edit_list": true,
+  "accurate_thumbnails": false,
+  "max_metadata_bytes": 536870912,
+  "max_frames": 5000000,
+  "transforms": true,
+  "ffmpeg_path": "ffmpeg",
+  "aac_encoder": "aac",
+  "transform_workers": 2
+}

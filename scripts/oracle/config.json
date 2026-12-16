@@ -1,0 +1,44 @@
+{
+  "listen": "127.0.0.1:18990",
+  "media_root": "./testdata/generated",
+  "vod_mode": "local",
+  "vod_segment_duration": 1000,
+  "vod_manifest_segment_durations_mode": "accurate",
+  "vod_align_segments_to_key_frames": true,
+  "vod_ignore_edit_list": false,
+  "vod_hls_output_iframes_playlist": false,
+  "vod_hls_absolute_master_urls": false,
+  "vod_hls_absolute_index_urls": false,
+  "transforms": true,
+  "locations_only": true,
+  "locations": [
+    {
+      "location": "/hls/",
+      "vod": "hls"
+    },
+    {
+      "location": "/dash/",
+      "vod": "dash"
+    },
+    {
+      "location": "/hds/",
+      "vod": "hds"
+    },
+    {
+      "location": "/mss/",
+      "vod": "mss"
+    },
+    {
+      "location": "/thumb/",
+      "vod": "thumb"
+    },
+    {
+      "location": "/sprite/",
+      "vod": "sprite"
+    },
+    {
+      "location": "/volume_map/",
+      "vod": "volume_map"
+    }
+  ]
+}

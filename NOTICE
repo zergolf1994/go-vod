@@ -1,0 +1,15 @@
+go-vod is a Go reimplementation of nginx-vod-module behavior.
+
+Reference source: https://github.com/vdohide/nginx-vod-module
+Pinned source commit: 1d1c3b33a442218f603dc47c630b7fb9526fda78
+Original upstream: https://github.com/kaltura/nginx-vod-module
+Bug-fix reference: https://github.com/dio-az/nginx-vod-module
+Reviewed fork commit: c739a51a70a5c64e2f92927f4f401e25f385cac8
+
+Original nginx-vod-module copyright notices and AGPL-3.0 license are
+preserved in LICENSE and source references. This reimplementation is
+distributed under AGPL-3.0. It includes no NGINX or FFmpeg binaries.
+
+Go dependencies have their own licenses; see go.mod and their upstream
+repositories. FFmpeg is an external optional runtime dependency for
+decoded-media operations and must be installed separately.

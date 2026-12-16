@@ -1,0 +1,257 @@
+{
+  "executed_utc": "2026-12-15T15:19:58.7137166Z",
+  "os": "Microsoft Windows 10.0.26300",
+  "architecture": "X64",
+  "binary": "go-vod 0.2.0-dev (unknown)",
+  "sha256": "c4a6fdd89d1a1397d01b91b71dacc3f884031349f1e46fcebba55fb6a69c733c",
+  "ffmpeg": "ffmpeg version N-121199-g5cb6d2221a-20250924 Copyright (c) 2000-2025 the FFmpeg developers",
+  "fixture": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "profile": "High",
+        "codec_type": "video",
+        "width": 64,
+        "height": 48,
+        "r_frame_rate": "5/1",
+        "duration": "36900.000000",
+        "nb_frames": "184500"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_type": "audio",
+        "sample_rate": "8000",
+        "channels": 1,
+        "r_frame_rate": "0/0",
+        "duration": "36900.000000",
+        "nb_frames": "288283"
+      }
+    ],
+    "format": {
+      "duration": "36900.000000",
+      "size": "33817291"
+    }
+  },
+  "fixture_sha256": "8c4d45e9a5a876433fd9202e49b9a7310eadc9c400e30898a5beb79db53e38e6",
+  "config": {
+    "listen": "127.0.0.1:39776",
+    "mode": "local",
+    "media_root": ".",
+    "vod_max_frame_count": 3500000,
+    "vod_segment_duration": 4000,
+    "vod_segment_count_policy": "last_rounded",
+    "vod_manifest_segment_durations_mode": "accurate",
+    "vod_align_segments_to_key_frames": "on",
+    "vod_force_continuous_timestamps": "on",
+    "vod_hls_output_iframes_playlist": "off",
+    "transforms": false
+  },
+  "commands": [
+    "ffmpeg.exe -nostdin -hide_banner -loglevel error -f lavfi -i \"testsrc2=size=64x48:rate=5\" -t 20 -c:v libx264 -preset veryfast -threads 1 -pix_fmt yuv420p -g 20 -bf 0 -sc_threshold 0 -an -y loop.mp4",
+    "ffmpeg.exe -nostdin -hide_banner -loglevel error -stream_loop 1844 -i loop.mp4 -f lavfi -i \"anullsrc=sample_rate=8000:channel_layout=mono\" -map 0:v:0 -map 1:a:0 -t 36900 -c:v copy -c:a aac -b:a 12k -threads 1 -movflags +faststart -y long.mp4",
+    "ffprobe.exe -v error -show_entries stream=index,codec_name,codec_type,profile,width,height,r_frame_rate,sample_rate,channels,duration,nb_frames:format=duration,size -of json long.mp4",
+    ".\\go-vod.exe --config config.json --check",
+    ".\\go-vod.exe --config config.json",
+    "curl.exe --noproxy \"*\" --fail --max-time 45 -o master.m3u8 http://127.0.0.1:39776/hls/long.mp4/master.m3u8",
+    "curl.exe --noproxy \"*\" --fail --max-time 45 -o index.m3u8 http://127.0.0.1:39776/hls/long.mp4/index-v1-a1.m3u8",
+    "curl.exe --noproxy \"*\" --fail --max-time 45 -o segment-1.ts http://127.0.0.1:39776/hls/long.mp4/seg-1-v1-a1.ts",
+    "ffprobe.exe -v error -count_frames -show_entries stream=index,codec_type,codec_name,start_pts,start_time,duration,nb_read_frames -of json segment-1.ts",
+    "ffmpeg.exe -nostdin -v error -xerror -i segment-1.ts -map 0:v:0 -map 0:a:0 -f null -",
+    "curl.exe --noproxy \"*\" --fail --max-time 45 -o segment-4501.ts http://127.0.0.1:39776/hls/long.mp4/seg-4501-v1-a1.ts",
+    "ffprobe.exe -v error -count_frames -show_entries stream=index,codec_type,codec_name,start_pts,start_time,duration,nb_read_frames -of json segment-4501.ts",
+    "ffmpeg.exe -nostdin -v error -xerror -i segment-4501.ts -map 0:v:0 -map 0:a:0 -f null -",
+    "curl.exe --noproxy \"*\" --fail --max-time 45 -o segment-7201.ts http://127.0.0.1:39776/hls/long.mp4/seg-7201-v1-a1.ts",
+    "ffprobe.exe -v error -count_frames -show_entries stream=index,codec_type,codec_name,start_pts,start_time,duration,nb_read_frames -of json segment-7201.ts",
+    "ffmpeg.exe -nostdin -v error -xerror -i segment-7201.ts -map 0:v:0 -map 0:a:0 -f null -",
+    "curl.exe --noproxy \"*\" --fail --max-time 45 -o segment-9001.ts http://127.0.0.1:39776/hls/long.mp4/seg-9001-v1-a1.ts",
+    "ffprobe.exe -v error -count_frames -show_entries stream=index,codec_type,codec_name,start_pts,start_time,duration,nb_read_frames -of json segment-9001.ts",
+    "ffmpeg.exe -nostdin -v error -xerror -i segment-9001.ts -map 0:v:0 -map 0:a:0 -f null -",
+    "curl.exe --noproxy \"*\" --fail --max-time 45 -o segment-9225.ts http://127.0.0.1:39776/hls/long.mp4/seg-9225-v1-a1.ts",
+    "ffprobe.exe -v error -count_frames -show_entries stream=index,codec_type,codec_name,start_pts,start_time,duration,nb_read_frames -of json segment-9225.ts",
+    "ffmpeg.exe -nostdin -v error -xerror -i segment-9225.ts -map 0:v:0 -map 0:a:0 -f null -",
+    "ffprobe.exe -v error -show_entries packet=stream_index,pts_time,duration_time -of csv=p=0 segment-9225.ts"
+  ],
+  "segments": [
+    {
+      "url": "http://127.0.0.1:39776/hls/long.mp4/seg-1-v1-a1.ts",
+      "status": 200,
+      "elapsed_seconds": 0.055633,
+      "bytes": 13160,
+      "segment_index": 1,
+      "timeline_seconds": 0,
+      "sha256": "3245aa05a2233dd6a115599de8b3c85e55f89b03307ed6fe19a1bcadd55059d1",
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "start_pts": 9090,
+          "start_time": "0.101000",
+          "duration": "4.000000",
+          "nb_read_frames": "20"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "start_pts": 9090,
+          "start_time": "0.101000",
+          "duration": "4.096000",
+          "nb_read_frames": "32"
+        }
+      ],
+      "decode_exit": 0
+    },
+    {
+      "url": "http://127.0.0.1:39776/hls/long.mp4/seg-4501-v1-a1.ts",
+      "status": 200,
+      "elapsed_seconds": 0.049266,
+      "bytes": 13160,
+      "segment_index": 4501,
+      "timeline_seconds": 18000,
+      "sha256": "0148bfc57dca29a348a0fb9d63a7913dbb5f9cbe652812615a327cceca07c170",
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "start_pts": 1620009090,
+          "start_time": "18000.101000",
+          "duration": "4.000000",
+          "nb_read_frames": "20"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "start_pts": 1620009090,
+          "start_time": "18000.101000",
+          "duration": "4.096000",
+          "nb_read_frames": "32"
+        }
+      ],
+      "decode_exit": 0
+    },
+    {
+      "url": "http://127.0.0.1:39776/hls/long.mp4/seg-7201-v1-a1.ts",
+      "status": 200,
+      "elapsed_seconds": 0.03701,
+      "bytes": 13160,
+      "segment_index": 7201,
+      "timeline_seconds": 28800,
+      "sha256": "1a21a61ccf217571af97fb7d97d9dd0df491febb3398249fb376749a6dd60f54",
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "start_pts": 2592009090,
+          "start_time": "28800.101000",
+          "duration": "4.000000",
+          "nb_read_frames": "20"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "start_pts": 2592009090,
+          "start_time": "28800.101000",
+          "duration": "4.096000",
+          "nb_read_frames": "32"
+        }
+      ],
+      "decode_exit": 0
+    },
+    {
+      "url": "http://127.0.0.1:39776/hls/long.mp4/seg-9001-v1-a1.ts",
+      "status": 200,
+      "elapsed_seconds": 0.05072,
+      "bytes": 13160,
+      "segment_index": 9001,
+      "timeline_seconds": 36000,
+      "sha256": "8e715645bdd3c479ce4e4a2ef4f2844194c4a89701aa52ec6966497cf4907ba5",
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "start_pts": 3240009090,
+          "start_time": "36000.101000",
+          "duration": "4.000000",
+          "nb_read_frames": "20"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "start_pts": 3240009090,
+          "start_time": "36000.101000",
+          "duration": "4.096000",
+          "nb_read_frames": "32"
+        }
+      ],
+      "decode_exit": 0
+    },
+    {
+      "url": "http://127.0.0.1:39776/hls/long.mp4/seg-9225-v1-a1.ts",
+      "status": 200,
+      "elapsed_seconds": 0.036564,
+      "bytes": 12972,
+      "segment_index": 9225,
+      "timeline_seconds": 36896,
+      "sha256": "46159f028b0f1d36de9d3047352fa64903559ab4cc26b095deaff37d3b96c461",
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "start_pts": 3320649090,
+          "start_time": "36896.101000",
+          "duration": "4.000000",
+          "nb_read_frames": "20"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "start_pts": 3320649090,
+          "start_time": "36896.101000",
+          "duration": "4.224000",
+          "nb_read_frames": "33"
+        }
+      ],
+      "decode_exit": 0
+    }
+  ],
+  "scope": "Synthetic local 10h15m VOD file, HTTP loopback HLS MPEG-TS, single client. Requests read the master, media playlist and selected segments.",
+  "limitations": [
+    "The H.264 source repeats a 20-second 64x48 5 fps clip with no B-frames. Audio is silent mono AAC-LC at 8 kHz.",
+    "This checks long timestamps and selected seek points, not sustained real-time playback, high-bitrate inputs, remote origins, physical iOS devices, or perceived A/V sync.",
+    "Local execution uses the executable identified by sha256 and this exact config. Timings are single-run observations only.",
+    "FFprobe reports 4.000 s video for each selected segment, 4.096 s audio for the first four selections, and 4.224 s audio for segment 9225. At 8 kHz one AAC-LC frame spans 128 ms. The observed final audio tail is 224 ms beyond video. Audio padding and synchronization were not acceptance criteria of this seek test."
+  ],
+  "master": {
+    "url": "http://127.0.0.1:39776/hls/long.mp4/master.m3u8",
+    "status": 200,
+    "elapsed_seconds": 0.090947,
+    "bytes": 176
+  },
+  "playlist": {
+    "url": "http://127.0.0.1:39776/hls/long.mp4/index-v1-a1.m3u8",
+    "status": 200,
+    "elapsed_seconds": 0.044187,
+    "bytes": 635531,
+    "duration_seconds": 36900.0,
+    "segment_count": 9225,
+    "endlist": true
+  },
+  "server_peak_working_set_bytes": 318869504,
+  "server_cpu_seconds": 0.515625,
+  "server_stopped": true,
+  "result": "pass"
+}

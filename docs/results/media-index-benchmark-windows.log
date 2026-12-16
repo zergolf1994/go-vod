@@ -1,0 +1,8 @@
+goos: windows
+goarch: amd64
+pkg: go-vod/internal/media
+cpu: Intel(R) Core(TM) Ultra 9 275HX
+BenchmarkParseSampleIndex/1000-24         	   21745	     58701 ns/op	  139969 B/op	      72 allocs/op
+BenchmarkParseSampleIndex/100000-24       	     300	   4089784 ns/op	13210307 B/op	      72 allocs/op
+PASS
+ok  	go-vod/internal/media	4.491s

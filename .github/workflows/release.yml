@@ -1,0 +1,61 @@
+name: Build & Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    uses: ./.github/workflows/ci.yml
+
+  release:
+    name: Build & Release
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Go
+        uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+
+      - name: Get version from tag
+        id: version
+        run: |
+          [[ "$GITHUB_REF_NAME" =~ ^v[0-9][a-zA-Z0-9._+-]*$ ]] || exit 1
+          echo "VERSION=$GITHUB_REF_NAME" >> "$GITHUB_OUTPUT"
+
+      - name: Build Linux (amd64 and arm64) and all release archives
+        run: go run scripts/build.go -version "$GITHUB_REF_NAME" -commit "$GITHUB_SHA"
+
+      - name: Verify downloads and Linux service before publishing
+        run: |
+          bash scripts/test-release.sh
+          sudo bash scripts/test-install.sh .build/release
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v3
+        with:
+          name: Release ${{ steps.version.outputs.VERSION }}
+          tag_name: ${{ github.ref_name }}
+          generate_release_notes: true
+          fail_on_unmatched_files: true
+          files: |
+            .build/release/linux
+            .build/release/linux-arm64
+            .build/release/config.json
+            .build/release/install.sh
+            .build/release/install.txt
+            .build/release/SHA256SUMS
+            .build/release/go-vod-*.tar.gz
+            .build/release/go-vod-*.zip

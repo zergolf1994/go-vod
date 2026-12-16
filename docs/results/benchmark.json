@@ -1,0 +1,153 @@
+{
+  "note": "Both services in Docker Linux on the same host; one C worker, Go GOMAXPROCS=1. Metadata cache64MiB and response cache48MiB each (C caches manifests; Go also caches payloads). Small AVC/AAC fixture, HTTP over Docker port forwarding. Cold means application cache only; OS page cache is warm. No production capacity claim.",
+  "results": {
+    "c": {
+      "manifest_cold": {
+        "requests": 1,
+        "concurrency": 1,
+        "elapsed_seconds": 0.030811599921435118,
+        "requests_per_second": 32.45530912220876,
+        "mib_per_second": 0.007923659453664248,
+        "p50_ms": 26.140499976463616,
+        "p95_ms": 26.140499976463616,
+        "cpu_seconds": 0.0441,
+        "memory_bytes": 27308032,
+        "memory_peak_bytes": 28655616
+      },
+      "manifest_warm_serial": {
+        "requests": 300,
+        "concurrency": 1,
+        "elapsed_seconds": 1.971472500008531,
+        "requests_per_second": 152.17052228661666,
+        "mib_per_second": 0.03715100641763102,
+        "p50_ms": 1.752949960064143,
+        "p95_ms": 24.628199986182153,
+        "cpu_seconds": 0.079528,
+        "memory_bytes": 27119616,
+        "memory_peak_bytes": 29061120
+      },
+      "manifest_warm_concurrent": {
+        "requests": 300,
+        "concurrency": 8,
+        "elapsed_seconds": 0.17370059993118048,
+        "requests_per_second": 1727.1097516005061,
+        "mib_per_second": 0.4216576541993423,
+        "p50_ms": 3.433950012549758,
+        "p95_ms": 15.025799977593124,
+        "cpu_seconds": 0.073526,
+        "memory_bytes": 26972160,
+        "memory_peak_bytes": 29061120
+      },
+      "segment_cold": {
+        "requests": 1,
+        "concurrency": 1,
+        "elapsed_seconds": 0.01824900007341057,
+        "requests_per_second": 54.79752293151858,
+        "mib_per_second": 3.3207452746967476,
+        "p50_ms": 17.765099997632205,
+        "p95_ms": 17.765099997632205,
+        "cpu_seconds": 0.038155,
+        "memory_bytes": 14979072,
+        "memory_peak_bytes": 16343040
+      },
+      "segment_warm_serial": {
+        "requests": 300,
+        "concurrency": 1,
+        "elapsed_seconds": 2.2428351999260485,
+        "requests_per_second": 133.75927041357818,
+        "mib_per_second": 8.105849341545497,
+        "p50_ms": 2.8678500093519688,
+        "p95_ms": 27.39810000639409,
+        "cpu_seconds": 0.141329,
+        "memory_bytes": 16650240,
+        "memory_peak_bytes": 18051072
+      },
+      "segment_warm_concurrent": {
+        "requests": 300,
+        "concurrency": 8,
+        "elapsed_seconds": 0.734887900063768,
+        "requests_per_second": 408.22552660612354,
+        "mib_per_second": 24.738581526431574,
+        "p50_ms": 18.42499995836988,
+        "p95_ms": 31.283400021493435,
+        "cpu_seconds": 0.205153,
+        "memory_bytes": 17014784,
+        "memory_peak_bytes": 18665472
+      }
+    },
+    "go": {
+      "manifest_cold": {
+        "requests": 1,
+        "concurrency": 1,
+        "elapsed_seconds": 0.01622769993264228,
+        "requests_per_second": 61.62302754862282,
+        "mib_per_second": 0.021685502210084744,
+        "p50_ms": 15.701199998147786,
+        "p95_ms": 15.701199998147786,
+        "cpu_seconds": 0.054106,
+        "memory_bytes": 12341248,
+        "memory_peak_bytes": 13971456
+      },
+      "manifest_warm_serial": {
+        "requests": 300,
+        "concurrency": 1,
+        "elapsed_seconds": 2.925755300093442,
+        "requests_per_second": 102.53762506742059,
+        "mib_per_second": 0.036083587312582203,
+        "p50_ms": 5.499300023075193,
+        "p95_ms": 29.464200022630394,
+        "cpu_seconds": 0.414506,
+        "memory_bytes": 17203200,
+        "memory_peak_bytes": 18624512
+      },
+      "manifest_warm_concurrent": {
+        "requests": 300,
+        "concurrency": 8,
+        "elapsed_seconds": 0.6087660000193864,
+        "requests_per_second": 492.80018921957924,
+        "mib_per_second": 0.17341925604059671,
+        "p50_ms": 13.376999995671213,
+        "p95_ms": 33.74179999809712,
+        "cpu_seconds": 0.367151,
+        "memory_bytes": 17727488,
+        "memory_peak_bytes": 19116032
+      },
+      "segment_cold": {
+        "requests": 1,
+        "concurrency": 1,
+        "elapsed_seconds": 0.10161410004366189,
+        "requests_per_second": 9.841153930117144,
+        "mib_per_second": 0.6845980952057505,
+        "p50_ms": 101.05499997735023,
+        "p95_ms": 101.05499997735023,
+        "cpu_seconds": 0.06803,
+        "memory_bytes": 13602816,
+        "memory_peak_bytes": 14979072
+      },
+      "segment_warm_serial": {
+        "requests": 300,
+        "concurrency": 1,
+        "elapsed_seconds": 2.206971399951726,
+        "requests_per_second": 135.93288975405935,
+        "mib_per_second": 9.456146917553047,
+        "p50_ms": 4.355749988462776,
+        "p95_ms": 25.374499964527786,
+        "cpu_seconds": 0.328936,
+        "memory_bytes": 17350656,
+        "memory_peak_bytes": 18690048
+      },
+      "segment_warm_concurrent": {
+        "requests": 300,
+        "concurrency": 8,
+        "elapsed_seconds": 0.5913766999728978,
+        "requests_per_second": 507.2908689397954,
+        "mib_per_second": 35.289597648567614,
+        "p50_ms": 12.40099995629862,
+        "p95_ms": 33.35990000050515,
+        "cpu_seconds": 0.356544,
+        "memory_bytes": 17887232,
+        "memory_peak_bytes": 20070400
+      }
+    }
+  }
+}

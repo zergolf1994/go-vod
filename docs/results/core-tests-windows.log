@@ -1,0 +1,175 @@
+=== RUN   TestParseSampleTables
+--- PASS: TestParseSampleTables (0.00s)
+=== RUN   TestParseLimitsAndTruncation
+--- PASS: TestParseLimitsAndTruncation (0.00s)
+=== RUN   TestLegacySourceTiming
+--- PASS: TestLegacySourceTiming (0.00s)
+=== RUN   TestCompressedMovie
+--- PASS: TestCompressedMovie (0.00s)
+=== RUN   TestESDSCodecAndChannelTypes
+--- PASS: TestESDSCodecAndChannelTypes (0.00s)
+=== RUN   TestEditListPrerollSegment
+--- PASS: TestEditListPrerollSegment (0.00s)
+=== RUN   TestSelectIndexesAndLanguages
+--- PASS: TestSelectIndexesAndLanguages (0.00s)
+=== RUN   TestSelectRetainsOriginalOrdinal
+--- PASS: TestSelectRetainsOriginalOrdinal (0.00s)
+=== RUN   TestDiscontinuousCodecViews
+--- PASS: TestDiscontinuousCodecViews (0.00s)
+=== RUN   TestFFmpegMP4Variants
+=== RUN   TestFFmpegMP4Variants/ordinary
+=== RUN   TestFFmpegMP4Variants/fragmented
+--- PASS: TestFFmpegMP4Variants (2.80s)
+    --- PASS: TestFFmpegMP4Variants/ordinary (0.38s)
+    --- PASS: TestFFmpegMP4Variants/fragmented (0.37s)
+=== RUN   TestParserAllocationAndDurationBudgets
+--- PASS: TestParserAllocationAndDurationBudgets (0.00s)
+=== RUN   TestOptionalTrackLabelsAndEditList
+--- PASS: TestOptionalTrackLabelsAndEditList (0.00s)
+=== RUN   TestTimestampRescaleExtremeValues
+--- PASS: TestTimestampRescaleExtremeValues (0.00s)
+=== RUN   TestSegmentFrameLimit
+--- PASS: TestSegmentFrameLimit (0.00s)
+=== RUN   TestVFRBFrameSourceMatchesDemuxer
+--- PASS: TestVFRBFrameSourceMatchesDemuxer (0.25s)
+=== RUN   TestMP3InMP4Source
+--- PASS: TestMP3InMP4Source (0.28s)
+=== RUN   TestLegacyMediaDecodedOracle
+    legacy_oracle_test.go:22: GO_VOD_ORACLE_URL is not configured
+--- SKIP: TestLegacyMediaDecodedOracle (0.00s)
+=== RUN   FuzzParseMP4
+=== RUN   FuzzParseMP4/seed#0
+=== RUN   FuzzParseMP4/seed#1
+--- PASS: FuzzParseMP4 (0.00s)
+    --- PASS: FuzzParseMP4/seed#0 (0.00s)
+    --- PASS: FuzzParseMP4/seed#1 (0.00s)
+PASS
+ok  	go-vod/internal/media	10.150s
+=== RUN   TestAccurateAACFrameBoundaries
+--- PASS: TestAccurateAACFrameBoundaries (0.00s)
+=== RUN   TestAccurateVideoAndEstimateAreDistinct
+--- PASS: TestAccurateVideoAndEstimateAreDistinct (0.00s)
+=== RUN   TestManifestDurationPolicy
+--- PASS: TestManifestDurationPolicy (0.00s)
+=== RUN   TestTimelineResourceLimits
+--- PASS: TestTimelineResourceLimits (0.00s)
+=== RUN   TestPoliciesAndBootstrap
+--- PASS: TestPoliciesAndBootstrap (0.00s)
+=== RUN   TestGOPAlignmentNoEmptySegments
+--- PASS: TestGOPAlignmentNoEmptySegments (0.00s)
+=== RUN   TestAlignedSegmentNumbersMatchLegacyOracle
+--- PASS: TestAlignedSegmentNumbersMatchLegacyOracle (0.00s)
+=== RUN   TestSparsePartsAndAbsoluteBase
+--- PASS: TestSparsePartsAndAbsoluteBase (0.00s)
+=== RUN   TestLiveStableIndicesAndDiscontinuity
+--- PASS: TestLiveStableIndicesAndDiscontinuity (0.00s)
+PASS
+ok  	go-vod/internal/segmenter	2.866s
+=== RUN   TestSRTUTF16AndSegmentCrossing
+--- PASS: TestSRTUTF16AndSegmentCrossing (0.00s)
+=== RUN   TestTTMLInheritedTimingAndLineBreaks
+--- PASS: TestTTMLInheritedTimingAndLineBreaks (0.00s)
+=== RUN   TestTTMLLegacyTextFlattening
+--- PASS: TestTTMLLegacyTextFlattening (0.00s)
+=== RUN   TestCAPAndMalformed
+--- PASS: TestCAPAndMalformed (0.00s)
+=== RUN   FuzzSubtitle
+=== RUN   FuzzSubtitle/seed#0
+=== RUN   FuzzSubtitle/seed#1
+--- PASS: FuzzSubtitle (0.00s)
+    --- PASS: FuzzSubtitle/seed#0 (0.00s)
+    --- PASS: FuzzSubtitle/seed#1 (0.00s)
+PASS
+ok  	go-vod/internal/subtitles	5.637s
+=== RUN   TestCBCSCiphertextMatchesLegacyC
+    cbcs_oracle_test.go:16: GO_VOD_CBCS_ORACLE is not configured
+--- SKIP: TestCBCSCiphertextMatchesLegacyC (0.00s)
+=== RUN   TestSampleAESEAC3DependentSyncframes
+--- PASS: TestSampleAESEAC3DependentSyncframes (0.00s)
+=== RUN   TestEncryptedMultipartInit
+--- PASS: TestEncryptedMultipartInit (0.00s)
+=== RUN   TestCENCNISTCTRVector
+--- PASS: TestCENCNISTCTRVector (0.00s)
+=== RUN   TestAES128NISTPrefixAndPadding
+--- PASS: TestAES128NISTPrefixAndPadding (0.00s)
+=== RUN   TestCBCSPatternAndSubsamples
+--- PASS: TestCBCSPatternAndSubsamples (0.00s)
+=== RUN   TestLazyMovieEncryption
+--- PASS: TestLazyMovieEncryption (0.00s)
+=== RUN   TestCBCSourceRandomAccess
+--- PASS: TestCBCSourceRandomAccess (0.00s)
+PASS
+ok  	go-vod/internal/drm	5.390s
+=== RUN   TestAnamorphicSourceThumbnail
+--- PASS: TestAnamorphicSourceThumbnail (2.60s)
+=== RUN   TestThumbnailGOPWindow
+--- PASS: TestThumbnailGOPWindow (0.00s)
+=== RUN   TestLegacyVolumeWindows
+--- PASS: TestLegacyVolumeWindows (0.00s)
+=== RUN   TestSpriteVTTGeometry
+--- PASS: TestSpriteVTTGeometry (0.00s)
+=== RUN   TestThumbnailPixelAspectRatio
+--- PASS: TestThumbnailPixelAspectRatio (0.00s)
+=== RUN   TestThumbnailClosestKeyframe
+--- PASS: TestThumbnailClosestKeyframe (0.00s)
+=== RUN   TestCancellationAndMissingExecutable
+--- PASS: TestCancellationAndMissingExecutable (0.04s)
+=== RUN   TestFFmpegTransforms
+=== RUN   TestFFmpegTransforms/thumbnail
+=== RUN   TestFFmpegTransforms/sprite
+=== RUN   TestFFmpegTransforms/volume
+=== RUN   TestFFmpegTransforms/rate_gain
+=== RUN   TestFFmpegTransforms/silence_and_mix
+=== RUN   TestFFmpegTransforms/shifted_gain
+=== RUN   TestFFmpegTransforms/failure_cleanup
+=== RUN   TestFFmpegTransforms/deadline
+--- PASS: TestFFmpegTransforms (2.97s)
+    --- PASS: TestFFmpegTransforms/thumbnail (0.16s)
+    --- PASS: TestFFmpegTransforms/sprite (0.17s)
+    --- PASS: TestFFmpegTransforms/volume (0.24s)
+    --- PASS: TestFFmpegTransforms/rate_gain (0.46s)
+    --- PASS: TestFFmpegTransforms/silence_and_mix (0.69s)
+    --- PASS: TestFFmpegTransforms/shifted_gain (0.22s)
+    --- PASS: TestFFmpegTransforms/failure_cleanup (0.24s)
+    --- PASS: TestFFmpegTransforms/deadline (0.01s)
+=== RUN   TestSourceBridgeRangeAndLifetime
+--- PASS: TestSourceBridgeRangeAndLifetime (0.30s)
+=== RUN   TestScalePreservesInput
+--- PASS: TestScalePreservesInput (0.00s)
+=== RUN   TestVolumeLegacyOracle
+    volume_oracle_test.go:20: GO_VOD_ORACLE_URL is not configured
+--- SKIP: TestVolumeLegacyOracle (0.00s)
+PASS
+ok  	go-vod/internal/transform	12.684s
+=== RUN   TestVersionClipAndHDSPrefixSelectors
+--- PASS: TestVersionClipAndHDSPrefixSelectors (0.00s)
+=== RUN   TestMappingLiveValidation
+--- PASS: TestMappingLiveValidation (0.00s)
+=== RUN   TestImageAndVolumeSelectors
+--- PASS: TestImageAndVolumeSelectors (0.00s)
+=== RUN   TestMixedSequenceGroupsAndTimingSelectors
+--- PASS: TestMixedSequenceGroupsAndTimingSelectors (0.00s)
+=== RUN   TestDecodeDynamicMapping
+--- PASS: TestDecodeDynamicMapping (0.00s)
+=== RUN   TestDecodeDynamicMappingRejectsMalformed
+--- PASS: TestDecodeDynamicMappingRejectsMalformed (0.00s)
+=== RUN   TestLegacySelectors
+--- PASS: TestLegacySelectors (0.00s)
+=== RUN   TestInvalidRequests
+--- PASS: TestInvalidRequests (0.00s)
+=== RUN   TestAllSequencesAndClipValidation
+--- PASS: TestAllSequencesAndClipValidation (0.00s)
+=== RUN   TestOverlayMatchesCObjectArrayRules
+--- PASS: TestOverlayMatchesCObjectArrayRules (0.00s)
+=== RUN   FuzzDecodeDynamicMapping
+=== RUN   FuzzDecodeDynamicMapping/seed#0
+=== RUN   FuzzDecodeDynamicMapping/seed#1
+--- PASS: FuzzDecodeDynamicMapping (0.00s)
+    --- PASS: FuzzDecodeDynamicMapping/seed#0 (0.00s)
+    --- PASS: FuzzDecodeDynamicMapping/seed#1 (0.00s)
+=== RUN   FuzzRequest
+=== RUN   FuzzRequest/seed#0
+--- PASS: FuzzRequest (0.00s)
+    --- PASS: FuzzRequest/seed#0 (0.00s)
+PASS
+ok  	go-vod/internal/mapping	2.979s

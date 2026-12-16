@@ -1,0 +1,27 @@
+CGO_ENABLED=0 go test -count=1 ./...
+ok  	go-vod/cmd	1.950s
+ok  	go-vod/internal/cache	0.235s
+ok  	go-vod/internal/config	0.627s
+ok  	go-vod/internal/drm	0.444s
+ok  	go-vod/internal/handlers	6.358s
+?   	go-vod/internal/logger	[no test files]
+ok  	go-vod/internal/mapping	0.325s
+ok  	go-vod/internal/media	0.793s
+ok  	go-vod/internal/packager	3.514s
+ok  	go-vod/internal/packager/dash	0.248s
+ok  	go-vod/internal/packager/hds	0.259s
+ok  	go-vod/internal/packager/hls	0.820s
+ok  	go-vod/internal/packager/mp4	0.269s
+?   	go-vod/internal/packager/mss	[no test files]
+?   	go-vod/internal/packager/webm	[no test files]
+ok  	go-vod/internal/segmenter	0.234s
+ok  	go-vod/internal/services	1.216s
+ok  	go-vod/internal/source	0.578s
+ok  	go-vod/internal/subtitles	0.324s
+ok  	go-vod/internal/transform	2.259s
+go vet passed
+configuration and enabled capabilities: OK (file="config.json", mode=local, locations=3, tls=false)
+configuration and enabled capabilities: OK (file="configs/local.json", mode=local, locations=0, tls=false)
+configuration and enabled capabilities: OK (file="configs/vdohide.json", mode=mapped, locations=0, tls=false)
+configuration and enabled capabilities: OK (file="configs/remote-8896.json", mode=remote, locations=0, tls=false)
+configuration and enabled capabilities: OK (file="scripts/oracle/config.json", mode=local, locations=7, tls=false)

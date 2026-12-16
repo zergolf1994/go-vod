@@ -1,0 +1,20 @@
+?   	go-vod/cmd	[no test files]
+ok  	go-vod/internal/cache	1.050s
+ok  	go-vod/internal/config	1.038s
+ok  	go-vod/internal/drm	1.036s
+ok  	go-vod/internal/handlers	8.239s
+?   	go-vod/internal/logger	[no test files]
+ok  	go-vod/internal/mapping	1.069s
+ok  	go-vod/internal/media	3.023s
+ok  	go-vod/internal/packager	8.430s
+ok  	go-vod/internal/packager/dash	1.110s
+ok  	go-vod/internal/packager/hds	1.107s
+?   	go-vod/internal/packager/hls	[no test files]
+?   	go-vod/internal/packager/mp4	[no test files]
+?   	go-vod/internal/packager/mss	[no test files]
+?   	go-vod/internal/packager/webm	[no test files]
+ok  	go-vod/internal/segmenter	1.051s
+ok  	go-vod/internal/services	2.723s
+ok  	go-vod/internal/source	1.135s
+ok  	go-vod/internal/subtitles	1.096s
+ok  	go-vod/internal/transform	5.069s

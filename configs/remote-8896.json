@@ -1,0 +1,13 @@
+{
+  "listen": "127.0.0.1:8890",
+  "mode": "remote",
+  "remote_url": "http://127.0.0.1:8896/api/files",
+  "segment_duration_ms": 4000,
+  "segment_count_policy": "last_rounded",
+  "manifest_durations": "accurate",
+  "align_keyframes": true,
+  "continuous_timestamps": true,
+  "hls_container": "fmp4",
+  "iframes": false,
+  "transforms": false
+}

@@ -1,0 +1,48 @@
+# Machine-specific settings and credentials
+.env
+.env.*
+!.env.example
+/config.json
+/config.*.json
+/configs/*.local.json
+/certs/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local content, private origins and generated reports
+/media/
+/mappings/
+/reports/
+/logs/
+/tmp/
+/cache/
+/data/
+/testdata/generated/
+*.log
+!/docs/results/*.log
+
+# Build, test and profiling output
+/.build/
+/dist/
+/bin/
+/go-vod
+*.exe
+*.test
+*.prof
+coverage.out
+/coverage/
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+
+install.txt

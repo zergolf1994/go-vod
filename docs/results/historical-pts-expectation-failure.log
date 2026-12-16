@@ -1,0 +1,9 @@
+ok  	go-vod/internal/transform	2.916s
+2026/11/06 21:24:19 ERROR request failed protocol_path=hls status=503 error="bad mapping"
+2026/11/06 21:24:19 ERROR request failed protocol_path=hls status=404 error="bad media data"
+2026/11/06 21:24:19 ERROR request failed protocol_path=hls status=400 error="bad request"
+--- FAIL: TestHTTPPresentationDelayAndIFrameIndex (0.21s)
+    compatibility_test.go:46: sample 0 changed wrong timing: {Offset:2503 Size:2852 DTS:1024 PTS:2048 Duration:512 Keyframe:true Data:[] Reader:<nil> Encryption:<nil> DescriptionIndex:1 CueID: CueSettings:} {Offset:2503 Size:2852 DTS:13824 PTS:27648 Duration:512 Keyframe:true Data:[] Reader:<nil> Encryption:<nil> DescriptionIndex:1 CueID: CueSettings:}
+FAIL
+FAIL	go-vod/internal/handlers	5.745s
+FAIL

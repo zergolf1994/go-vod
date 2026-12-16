@@ -1,0 +1,12 @@
+=== RUN   TestLegacyMalformedStatusAndSubtitleSniffing
+--- PASS: TestLegacyMalformedStatusAndSubtitleSniffing (0.03s)
+=== RUN   TestLocalFallbackProxiesOriginalRequest
+--- PASS: TestLocalFallbackProxiesOriginalRequest (0.05s)
+=== RUN   TestMappedFallbackPreservesRedirectAndStatus
+--- PASS: TestMappedFallbackPreservesRedirectAndStatus (0.00s)
+PASS
+ok  	go-vod/internal/handlers	1.349s
+=== RUN   TestEncryptedHTTPSubtitles
+--- PASS: TestEncryptedHTTPSubtitles (0.06s)
+PASS
+ok  	go-vod/internal/services	1.142s

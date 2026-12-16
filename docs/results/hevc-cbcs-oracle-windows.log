@@ -1,0 +1,6 @@
+=== RUN   TestCBCSCiphertextMatchesLegacyC
+    cbcs_oracle_test.go:112: matched 50 video samples with C CBCS
+    cbcs_oracle_test.go:112: matched 95 audio samples with C CBCS
+--- PASS: TestCBCSCiphertextMatchesLegacyC (0.01s)
+PASS
+ok  	go-vod/internal/drm	1.518s

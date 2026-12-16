@@ -1,0 +1,5 @@
+ok  	go-vod/internal/media	1.181s
+ok  	go-vod/internal/transform	2.863s
+ok  	go-vod/internal/subtitles	0.520s
+ok  	go-vod/internal/segmenter	0.452s
+ok  	go-vod/internal/drm	0.850s

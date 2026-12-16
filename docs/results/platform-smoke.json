@@ -1,0 +1,122 @@
+[
+  {
+    "bytes": 3,
+    "native": true,
+    "platform": "windows-amd64",
+    "endpoint": "/healthz",
+    "contentType": "text/plain",
+    "status": 200
+  },
+  {
+    "bytes": 369,
+    "native": true,
+    "platform": "windows-amd64",
+    "endpoint": "/hls/av.mp4/index-v1-a1.m3u8",
+    "contentType": "application/vnd.apple.mpegurl",
+    "status": 206
+  },
+  {
+    "bytes": 1024,
+    "native": true,
+    "platform": "windows-amd64",
+    "endpoint": "/hls/av.mp4/seg-1-v1-a1.ts",
+    "contentType": "video/mp2t",
+    "status": 206
+  },
+  {
+    "bytes": 1024,
+    "native": true,
+    "platform": "windows-amd64",
+    "endpoint": "/dash/av.mp4/manifest.mpd",
+    "contentType": "application/dash+xml",
+    "status": 206
+  },
+  {
+    "bytes": 1024,
+    "native": true,
+    "platform": "windows-amd64",
+    "endpoint": "/mp4/av.mp4",
+    "contentType": "video/mp4",
+    "status": 206
+  },
+  {
+    "bytes": 3,
+    "native": true,
+    "platform": "linux-amd64",
+    "endpoint": "/healthz",
+    "contentType": "text/plain",
+    "status": 200
+  },
+  {
+    "bytes": 369,
+    "native": true,
+    "platform": "linux-amd64",
+    "endpoint": "/hls/av.mp4/index-v1-a1.m3u8",
+    "contentType": "application/vnd.apple.mpegurl",
+    "status": 206
+  },
+  {
+    "bytes": 1024,
+    "native": true,
+    "platform": "linux-amd64",
+    "endpoint": "/hls/av.mp4/seg-1-v1-a1.ts",
+    "contentType": "video/mp2t",
+    "status": 206
+  },
+  {
+    "bytes": 1024,
+    "native": true,
+    "platform": "linux-amd64",
+    "endpoint": "/dash/av.mp4/manifest.mpd",
+    "contentType": "application/dash+xml",
+    "status": 206
+  },
+  {
+    "bytes": 1024,
+    "native": true,
+    "platform": "linux-amd64",
+    "endpoint": "/mp4/av.mp4",
+    "contentType": "video/mp4",
+    "status": 206
+  },
+  {
+    "bytes": 3,
+    "native": false,
+    "platform": "linux-arm64",
+    "endpoint": "/healthz",
+    "contentType": "text/plain",
+    "status": 200
+  },
+  {
+    "bytes": 369,
+    "native": false,
+    "platform": "linux-arm64",
+    "endpoint": "/hls/av.mp4/index-v1-a1.m3u8",
+    "contentType": "application/vnd.apple.mpegurl",
+    "status": 206
+  },
+  {
+    "bytes": 1024,
+    "native": false,
+    "platform": "linux-arm64",
+    "endpoint": "/hls/av.mp4/seg-1-v1-a1.ts",
+    "contentType": "video/mp2t",
+    "status": 206
+  },
+  {
+    "bytes": 1024,
+    "native": false,
+    "platform": "linux-arm64",
+    "endpoint": "/dash/av.mp4/manifest.mpd",
+    "contentType": "application/dash+xml",
+    "status": 206
+  },
+  {
+    "bytes": 1024,
+    "native": false,
+    "platform": "linux-arm64",
+    "endpoint": "/mp4/av.mp4",
+    "contentType": "video/mp4",
+    "status": 206
+  }
+]

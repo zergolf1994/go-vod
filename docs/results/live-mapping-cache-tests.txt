@@ -1,0 +1,20 @@
+=== RUN   TestOptionalLiveMappingCacheConfig
+--- PASS: TestOptionalLiveMappingCacheConfig (0.00s)
+PASS
+ok  	go-vod/internal/config	0.589s
+=== RUN   TestIndependentLiveMappingCacheBudgets
+=== RUN   TestIndependentLiveMappingCacheBudgets/live_only
+=== RUN   TestIndependentLiveMappingCacheBudgets/vod_only
+=== RUN   TestIndependentLiveMappingCacheBudgets/both
+--- PASS: TestIndependentLiveMappingCacheBudgets (0.01s)
+    --- PASS: TestIndependentLiveMappingCacheBudgets/live_only (0.00s)
+    --- PASS: TestIndependentLiveMappingCacheBudgets/vod_only (0.00s)
+    --- PASS: TestIndependentLiveMappingCacheBudgets/both (0.00s)
+=== RUN   TestLiveMappingTTLZeroAndSharedDefault
+--- PASS: TestLiveMappingTTLZeroAndSharedDefault (0.00s)
+PASS
+ok  	go-vod/internal/services	1.105s
+=== RUN   TestIndependentLiveMappingStatus
+--- PASS: TestIndependentLiveMappingStatus (0.00s)
+PASS
+ok  	go-vod/internal/handlers	1.147s

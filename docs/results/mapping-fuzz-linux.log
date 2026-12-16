@@ -1,0 +1,10 @@
+fuzz: elapsed: 0s, gathering baseline coverage: 0/1 completed
+fuzz: elapsed: 0s, gathering baseline coverage: 1/1 completed, now fuzzing with 2 workers
+fuzz: elapsed: 3s, execs: 74888 (24956/sec), new interesting: 44 (total: 45)
+fuzz: elapsed: 6s, execs: 119649 (14919/sec), new interesting: 67 (total: 68)
+fuzz: elapsed: 9s, execs: 142935 (7720/sec), new interesting: 81 (total: 82)
+fuzz: elapsed: 12s, execs: 222365 (26622/sec), new interesting: 95 (total: 96)
+fuzz: elapsed: 15s, execs: 333799 (37144/sec), new interesting: 115 (total: 116)
+fuzz: elapsed: 15s, execs: 333799 (0/sec), new interesting: 115 (total: 116)
+PASS
+ok  	go-vod/internal/mapping	15.095s

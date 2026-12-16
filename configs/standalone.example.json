@@ -1,0 +1,42 @@
+{
+  "listen": "127.0.0.1:8889",
+  "vod_mode": "local",
+  "media_root": "./media",
+  "vod_segment_duration": 4000,
+  "vod_segment_count_policy": "last_short",
+  "vod_manifest_segment_durations_mode": "estimate",
+  "vod_align_segments_to_key_frames": false,
+  "vod_hls_container_format": "auto",
+  "vod_hls_output_iframes_playlist": true,
+  "vod_force_continuous_timestamps": false,
+  "vod_ignore_edit_list": false,
+  "vod_thumb_accurate_positioning": true,
+  "vod_status": "/vod_status",
+  "transforms": false,
+  "locations": [
+    {
+      "location": "/local/",
+      "vod_mode": "local"
+    },
+    {
+      "location": "/remote/",
+      "vod_mode": "remote",
+      "allow_direct_url": true
+    },
+    {
+      "location": "/mapped/",
+      "vod_mode": "mapped",
+      "mapping_url": "./mappings",
+      "vod_metadata_cache": 268435456,
+      "mapping": {
+        "allow_any_url": true
+      },
+      "vod_hls_skip_gaps": true,
+      "vod_hls_gap_threshold_ms": 500,
+      "vod_align_segments_to_key_frames": true,
+      "vod_manifest_segment_durations_mode": "accurate",
+      "metadata_cache_ttl_seconds": 31536000,
+      "source_revalidate_seconds": 60
+    }
+  ]
+}

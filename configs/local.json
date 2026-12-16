@@ -1,0 +1,6 @@
+{
+  "listen": "127.0.0.1:8889",
+  "mode": "local",
+  "media_root": "./testdata",
+  "transforms": false
+}

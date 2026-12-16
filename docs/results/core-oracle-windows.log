@@ -1,0 +1,20 @@
+=== RUN   TestLegacyMediaDecodedOracle
+=== RUN   TestLegacyMediaDecodedOracle/hls
+    legacy_oracle_test.go:99: decoded audio SHA256=3c31dd3acd28d451017fc0ce9fc9f6087686d92512499e04664dea4ba6191021
+=== RUN   TestLegacyMediaDecodedOracle/dash
+    legacy_oracle_test.go:99: decoded audio SHA256=3c31dd3acd28d451017fc0ce9fc9f6087686d92512499e04664dea4ba6191021
+--- PASS: TestLegacyMediaDecodedOracle (3.37s)
+    --- PASS: TestLegacyMediaDecodedOracle/hls (0.60s)
+    --- PASS: TestLegacyMediaDecodedOracle/dash (0.51s)
+PASS
+ok  	go-vod/internal/media	10.370s
+=== RUN   TestVolumeLegacyOracle
+--- PASS: TestVolumeLegacyOracle (1.51s)
+PASS
+ok  	go-vod/internal/transform	8.696s
+=== RUN   TestCBCSCiphertextMatchesLegacyC
+    cbcs_oracle_test.go:108: matched 50 video samples with C CBCS
+    cbcs_oracle_test.go:108: matched 94 audio samples with C CBCS
+--- PASS: TestCBCSCiphertextMatchesLegacyC (0.08s)
+PASS
+ok  	go-vod/internal/drm	5.887s

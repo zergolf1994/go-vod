@@ -1,0 +1,10 @@
+fuzz: elapsed: 0s, gathering baseline coverage: 0/27 completed
+fuzz: elapsed: 0s, gathering baseline coverage: 27/27 completed, now fuzzing with 4 workers
+fuzz: elapsed: 3s, execs: 6200 (2066/sec), new interesting: 0 (total: 27)
+fuzz: elapsed: 6s, execs: 469494 (154431/sec), new interesting: 4 (total: 31)
+fuzz: elapsed: 9s, execs: 802200 (110910/sec), new interesting: 5 (total: 32)
+fuzz: elapsed: 12s, execs: 922123 (39972/sec), new interesting: 6 (total: 33)
+fuzz: elapsed: 15s, execs: 1376790 (151561/sec), new interesting: 9 (total: 36)
+fuzz: elapsed: 16s, execs: 1376790 (0/sec), new interesting: 9 (total: 36)
+PASS
+ok  	go-vod/internal/media	16.883s

@@ -1,0 +1,793 @@
+{"Time":"2026-11-06T21:27:15.2403025+07:00","Action":"start","Package":"go-vod/cmd"}
+{"Time":"2026-11-06T21:27:15.2403025+07:00","Action":"output","Package":"go-vod/cmd","Output":"?   \tgo-vod/cmd\t[no test files]\n"}
+{"Time":"2026-11-06T21:27:15.2403025+07:00","Action":"skip","Package":"go-vod/cmd","Elapsed":0}
+{"Time":"2026-11-06T21:27:15.2403025+07:00","Action":"start","Package":"go-vod/internal/cache"}
+{"Time":"2026-11-06T21:27:15.2403025+07:00","Action":"start","Package":"go-vod/internal/config"}
+{"Time":"2026-11-06T21:27:15.6616706+07:00","Action":"start","Package":"go-vod/internal/drm"}
+{"Time":"2026-11-06T21:27:15.9934423+07:00","Action":"run","Package":"go-vod/internal/cache","Test":"TestBoundedLRU"}
+{"Time":"2026-11-06T21:27:15.9934423+07:00","Action":"output","Package":"go-vod/internal/cache","Test":"TestBoundedLRU","Output":"=== RUN   TestBoundedLRU\n"}
+{"Time":"2026-11-06T21:27:15.9950233+07:00","Action":"output","Package":"go-vod/internal/cache","Test":"TestBoundedLRU","Output":"--- PASS: TestBoundedLRU (0.00s)\n"}
+{"Time":"2026-11-06T21:27:15.9955524+07:00","Action":"pass","Package":"go-vod/internal/cache","Test":"TestBoundedLRU","Elapsed":0}
+{"Time":"2026-11-06T21:27:15.9955524+07:00","Action":"run","Package":"go-vod/internal/cache","Test":"TestConcurrentCache"}
+{"Time":"2026-11-06T21:27:15.9955524+07:00","Action":"output","Package":"go-vod/internal/cache","Test":"TestConcurrentCache","Output":"=== RUN   TestConcurrentCache\n"}
+{"Time":"2026-11-06T21:27:15.9976715+07:00","Action":"output","Package":"go-vod/internal/cache","Test":"TestConcurrentCache","Output":"--- PASS: TestConcurrentCache (0.00s)\n"}
+{"Time":"2026-11-06T21:27:15.9976715+07:00","Action":"pass","Package":"go-vod/internal/cache","Test":"TestConcurrentCache","Elapsed":0}
+{"Time":"2026-11-06T21:27:15.9976715+07:00","Action":"output","Package":"go-vod/internal/cache","Output":"PASS\n"}
+{"Time":"2026-11-06T21:27:16.0003557+07:00","Action":"output","Package":"go-vod/internal/cache","Output":"ok  \tgo-vod/internal/cache\t0.760s\n"}
+{"Time":"2026-11-06T21:27:16.0003557+07:00","Action":"pass","Package":"go-vod/internal/cache","Elapsed":0.76}
+{"Time":"2026-11-06T21:27:16.113988+07:00","Action":"run","Package":"go-vod/internal/config","Test":"TestConfigurationPrecedenceAndInvalidInput"}
+{"Time":"2026-11-06T21:27:16.113988+07:00","Action":"output","Package":"go-vod/internal/config","Test":"TestConfigurationPrecedenceAndInvalidInput","Output":"=== RUN   TestConfigurationPrecedenceAndInvalidInput\n"}
+{"Time":"2026-11-06T21:27:16.1878417+07:00","Action":"output","Package":"go-vod/internal/config","Test":"TestConfigurationPrecedenceAndInvalidInput","Output":"--- PASS: TestConfigurationPrecedenceAndInvalidInput (0.07s)\n"}
+{"Time":"2026-11-06T21:27:16.1878417+07:00","Action":"pass","Package":"go-vod/internal/config","Test":"TestConfigurationPrecedenceAndInvalidInput","Elapsed":0.07}
+{"Time":"2026-11-06T21:27:16.1878417+07:00","Action":"run","Package":"go-vod/internal/config","Test":"TestProxyHeaderConfiguration"}
+{"Time":"2026-11-06T21:27:16.1878417+07:00","Action":"output","Package":"go-vod/internal/config","Test":"TestProxyHeaderConfiguration","Output":"=== RUN   TestProxyHeaderConfiguration\n"}
+{"Time":"2026-11-06T21:27:16.1878417+07:00","Action":"output","Package":"go-vod/internal/config","Test":"TestProxyHeaderConfiguration","Output":"--- PASS: TestProxyHeaderConfiguration (0.00s)\n"}
+{"Time":"2026-11-06T21:27:16.1883669+07:00","Action":"pass","Package":"go-vod/internal/config","Test":"TestProxyHeaderConfiguration","Elapsed":0}
+{"Time":"2026-11-06T21:27:16.1883669+07:00","Action":"run","Package":"go-vod/internal/config","Test":"TestOptionalLiveMappingCacheConfig"}
+{"Time":"2026-11-06T21:27:16.1883669+07:00","Action":"output","Package":"go-vod/internal/config","Test":"TestOptionalLiveMappingCacheConfig","Output":"=== RUN   TestOptionalLiveMappingCacheConfig\n"}
+{"Time":"2026-11-06T21:27:16.1889065+07:00","Action":"output","Package":"go-vod/internal/config","Test":"TestOptionalLiveMappingCacheConfig","Output":"--- PASS: TestOptionalLiveMappingCacheConfig (0.00s)\n"}
+{"Time":"2026-11-06T21:27:16.1889065+07:00","Action":"pass","Package":"go-vod/internal/config","Test":"TestOptionalLiveMappingCacheConfig","Elapsed":0}
+{"Time":"2026-11-06T21:27:16.1889065+07:00","Action":"output","Package":"go-vod/internal/config","Output":"PASS\n"}
+{"Time":"2026-11-06T21:27:16.193109+07:00","Action":"output","Package":"go-vod/internal/config","Output":"ok  \tgo-vod/internal/config\t0.953s\n"}
+{"Time":"2026-11-06T21:27:16.193109+07:00","Action":"pass","Package":"go-vod/internal/config","Elapsed":0.953}
+{"Time":"2026-11-06T21:27:16.8940965+07:00","Action":"start","Package":"go-vod/internal/handlers"}
+{"Time":"2026-11-06T21:27:16.8940965+07:00","Action":"start","Package":"go-vod/internal/logger"}
+{"Time":"2026-11-06T21:27:16.8940965+07:00","Action":"output","Package":"go-vod/internal/logger","Output":"?   \tgo-vod/internal/logger\t[no test files]\n"}
+{"Time":"2026-11-06T21:27:16.8940965+07:00","Action":"skip","Package":"go-vod/internal/logger","Elapsed":0}
+{"Time":"2026-11-06T21:27:16.8940965+07:00","Action":"start","Package":"go-vod/internal/mapping"}
+{"Time":"2026-11-06T21:27:16.894621+07:00","Action":"start","Package":"go-vod/internal/media"}
+{"Time":"2026-11-06T21:27:16.894621+07:00","Action":"start","Package":"go-vod/internal/packager"}
+{"Time":"2026-11-06T21:27:16.894621+07:00","Action":"start","Package":"go-vod/internal/packager/dash"}
+{"Time":"2026-11-06T21:27:16.894621+07:00","Action":"start","Package":"go-vod/internal/packager/hds"}
+{"Time":"2026-11-06T21:27:16.8952074+07:00","Action":"start","Package":"go-vod/internal/packager/hls"}
+{"Time":"2026-11-06T21:27:16.8952074+07:00","Action":"output","Package":"go-vod/internal/packager/hls","Output":"?   \tgo-vod/internal/packager/hls\t[no test files]\n"}
+{"Time":"2026-11-06T21:27:16.8952074+07:00","Action":"skip","Package":"go-vod/internal/packager/hls","Elapsed":0}
+{"Time":"2026-11-06T21:27:16.8952074+07:00","Action":"start","Package":"go-vod/internal/packager/mp4"}
+{"Time":"2026-11-06T21:27:16.8952074+07:00","Action":"output","Package":"go-vod/internal/packager/mp4","Output":"?   \tgo-vod/internal/packager/mp4\t[no test files]\n"}
+{"Time":"2026-11-06T21:27:16.8952074+07:00","Action":"skip","Package":"go-vod/internal/packager/mp4","Elapsed":0}
+{"Time":"2026-11-06T21:27:16.8952074+07:00","Action":"start","Package":"go-vod/internal/packager/mss"}
+{"Time":"2026-11-06T21:27:16.8952074+07:00","Action":"start","Package":"go-vod/internal/packager/webm"}
+{"Time":"2026-11-06T21:27:16.8952074+07:00","Action":"output","Package":"go-vod/internal/packager/mss","Output":"?   \tgo-vod/internal/packager/mss\t[no test files]\n"}
+{"Time":"2026-11-06T21:27:16.8952074+07:00","Action":"output","Package":"go-vod/internal/packager/webm","Output":"?   \tgo-vod/internal/packager/webm\t[no test files]\n"}
+{"Time":"2026-11-06T21:27:16.8952074+07:00","Action":"skip","Package":"go-vod/internal/packager/webm","Elapsed":0}
+{"Time":"2026-11-06T21:27:16.8952074+07:00","Action":"skip","Package":"go-vod/internal/packager/mss","Elapsed":0}
+{"Time":"2026-11-06T21:27:16.8952074+07:00","Action":"start","Package":"go-vod/internal/segmenter"}
+{"Time":"2026-11-06T21:27:16.8957509+07:00","Action":"start","Package":"go-vod/internal/services"}
+{"Time":"2026-11-06T21:27:16.8957509+07:00","Action":"start","Package":"go-vod/internal/source"}
+{"Time":"2026-11-06T21:27:16.8957509+07:00","Action":"start","Package":"go-vod/internal/subtitles"}
+{"Time":"2026-11-06T21:27:16.8957509+07:00","Action":"start","Package":"go-vod/internal/transform"}
+{"Time":"2026-11-06T21:27:17.5757809+07:00","Action":"run","Package":"go-vod/internal/packager/hds","Test":"TestManifestAMFMetadataAndAlternateAudio"}
+{"Time":"2026-11-06T21:27:17.5757809+07:00","Action":"output","Package":"go-vod/internal/packager/hds","Test":"TestManifestAMFMetadataAndAlternateAudio","Output":"=== RUN   TestManifestAMFMetadataAndAlternateAudio\n"}
+{"Time":"2026-11-06T21:27:17.5765386+07:00","Action":"output","Package":"go-vod/internal/packager/hds","Test":"TestManifestAMFMetadataAndAlternateAudio","Output":"--- PASS: TestManifestAMFMetadataAndAlternateAudio (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.5765386+07:00","Action":"pass","Package":"go-vod/internal/packager/hds","Test":"TestManifestAMFMetadataAndAlternateAudio","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.5765386+07:00","Action":"output","Package":"go-vod/internal/packager/hds","Output":"PASS\n"}
+{"Time":"2026-11-06T21:27:17.5812136+07:00","Action":"output","Package":"go-vod/internal/packager/hds","Output":"ok  \tgo-vod/internal/packager/hds\t0.687s\n"}
+{"Time":"2026-11-06T21:27:17.5812136+07:00","Action":"pass","Package":"go-vod/internal/packager/hds","Elapsed":0.687}
+{"Time":"2026-11-06T21:27:17.6711323+07:00","Action":"run","Package":"go-vod/internal/segmenter","Test":"TestAccurateAACFrameBoundaries"}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestAccurateAACFrameBoundaries","Output":"=== RUN   TestAccurateAACFrameBoundaries\n"}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestAccurateAACFrameBoundaries","Output":"--- PASS: TestAccurateAACFrameBoundaries (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"pass","Package":"go-vod/internal/segmenter","Test":"TestAccurateAACFrameBoundaries","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"run","Package":"go-vod/internal/segmenter","Test":"TestAccurateVideoAndEstimateAreDistinct"}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestAccurateVideoAndEstimateAreDistinct","Output":"=== RUN   TestAccurateVideoAndEstimateAreDistinct\n"}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"run","Package":"go-vod/internal/packager/dash","Test":"TestIndependentTrackTimelinesAndSparseURLs"}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestAccurateVideoAndEstimateAreDistinct","Output":"--- PASS: TestAccurateVideoAndEstimateAreDistinct (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"pass","Package":"go-vod/internal/segmenter","Test":"TestAccurateVideoAndEstimateAreDistinct","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"run","Package":"go-vod/internal/segmenter","Test":"TestManifestDurationPolicy"}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestManifestDurationPolicy","Output":"=== RUN   TestManifestDurationPolicy\n"}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestManifestDurationPolicy","Output":"--- PASS: TestManifestDurationPolicy (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"pass","Package":"go-vod/internal/segmenter","Test":"TestManifestDurationPolicy","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"run","Package":"go-vod/internal/segmenter","Test":"TestTimelineResourceLimits"}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"output","Package":"go-vod/internal/packager/dash","Test":"TestIndependentTrackTimelinesAndSparseURLs","Output":"=== RUN   TestIndependentTrackTimelinesAndSparseURLs\n"}
+{"Time":"2026-11-06T21:27:17.6716576+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestTimelineResourceLimits","Output":"=== RUN   TestTimelineResourceLimits\n"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestTimelineResourceLimits","Output":"--- PASS: TestTimelineResourceLimits (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"pass","Package":"go-vod/internal/segmenter","Test":"TestTimelineResourceLimits","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"run","Package":"go-vod/internal/segmenter","Test":"TestPoliciesAndBootstrap"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestPoliciesAndBootstrap","Output":"=== RUN   TestPoliciesAndBootstrap\n"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestPoliciesAndBootstrap","Output":"--- PASS: TestPoliciesAndBootstrap (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"pass","Package":"go-vod/internal/segmenter","Test":"TestPoliciesAndBootstrap","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"run","Package":"go-vod/internal/segmenter","Test":"TestGOPAlignmentNoEmptySegments"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestGOPAlignmentNoEmptySegments","Output":"=== RUN   TestGOPAlignmentNoEmptySegments\n"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestGOPAlignmentNoEmptySegments","Output":"--- PASS: TestGOPAlignmentNoEmptySegments (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"pass","Package":"go-vod/internal/segmenter","Test":"TestGOPAlignmentNoEmptySegments","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"run","Package":"go-vod/internal/segmenter","Test":"TestAlignedSegmentNumbersMatchLegacyOracle"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestAlignedSegmentNumbersMatchLegacyOracle","Output":"=== RUN   TestAlignedSegmentNumbersMatchLegacyOracle\n"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestAlignedSegmentNumbersMatchLegacyOracle","Output":"--- PASS: TestAlignedSegmentNumbersMatchLegacyOracle (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"pass","Package":"go-vod/internal/segmenter","Test":"TestAlignedSegmentNumbersMatchLegacyOracle","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"run","Package":"go-vod/internal/segmenter","Test":"TestSparsePartsAndAbsoluteBase"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestSparsePartsAndAbsoluteBase","Output":"=== RUN   TestSparsePartsAndAbsoluteBase\n"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestSparsePartsAndAbsoluteBase","Output":"--- PASS: TestSparsePartsAndAbsoluteBase (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"pass","Package":"go-vod/internal/segmenter","Test":"TestSparsePartsAndAbsoluteBase","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"run","Package":"go-vod/internal/segmenter","Test":"TestLiveStableIndicesAndDiscontinuity"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestLiveStableIndicesAndDiscontinuity","Output":"=== RUN   TestLiveStableIndicesAndDiscontinuity\n"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"output","Package":"go-vod/internal/segmenter","Test":"TestLiveStableIndicesAndDiscontinuity","Output":"--- PASS: TestLiveStableIndicesAndDiscontinuity (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"pass","Package":"go-vod/internal/segmenter","Test":"TestLiveStableIndicesAndDiscontinuity","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"output","Package":"go-vod/internal/segmenter","Output":"PASS\n"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"output","Package":"go-vod/internal/packager/dash","Test":"TestIndependentTrackTimelinesAndSparseURLs","Output":"--- PASS: TestIndependentTrackTimelinesAndSparseURLs (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.672198+07:00","Action":"pass","Package":"go-vod/internal/packager/dash","Test":"TestIndependentTrackTimelinesAndSparseURLs","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.6727508+07:00","Action":"output","Package":"go-vod/internal/packager/dash","Output":"PASS\n"}
+{"Time":"2026-11-06T21:27:17.6733167+07:00","Action":"output","Package":"go-vod/internal/segmenter","Output":"ok  \tgo-vod/internal/segmenter\t0.778s\n"}
+{"Time":"2026-11-06T21:27:17.6733167+07:00","Action":"pass","Package":"go-vod/internal/segmenter","Elapsed":0.778}
+{"Time":"2026-11-06T21:27:17.6748419+07:00","Action":"output","Package":"go-vod/internal/packager/dash","Output":"ok  \tgo-vod/internal/packager/dash\t0.780s\n"}
+{"Time":"2026-11-06T21:27:17.6748419+07:00","Action":"pass","Package":"go-vod/internal/packager/dash","Elapsed":0.78}
+{"Time":"2026-11-06T21:27:17.7297494+07:00","Action":"run","Package":"go-vod/internal/drm","Test":"TestCBCSCiphertextMatchesLegacyC"}
+{"Time":"2026-11-06T21:27:17.7297494+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestCBCSCiphertextMatchesLegacyC","Output":"=== RUN   TestCBCSCiphertextMatchesLegacyC\n"}
+{"Time":"2026-11-06T21:27:17.7303189+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestCBCSCiphertextMatchesLegacyC","Output":"    cbcs_oracle_test.go:16: GO_VOD_CBCS_ORACLE is not configured\n"}
+{"Time":"2026-11-06T21:27:17.7303189+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestCBCSCiphertextMatchesLegacyC","Output":"--- SKIP: TestCBCSCiphertextMatchesLegacyC (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7303189+07:00","Action":"skip","Package":"go-vod/internal/drm","Test":"TestCBCSCiphertextMatchesLegacyC","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7303189+07:00","Action":"run","Package":"go-vod/internal/drm","Test":"TestSampleAESEAC3DependentSyncframes"}
+{"Time":"2026-11-06T21:27:17.7303189+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestSampleAESEAC3DependentSyncframes","Output":"=== RUN   TestSampleAESEAC3DependentSyncframes\n"}
+{"Time":"2026-11-06T21:27:17.7303189+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestSampleAESEAC3DependentSyncframes","Output":"--- PASS: TestSampleAESEAC3DependentSyncframes (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7303189+07:00","Action":"pass","Package":"go-vod/internal/drm","Test":"TestSampleAESEAC3DependentSyncframes","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7303189+07:00","Action":"run","Package":"go-vod/internal/drm","Test":"TestEncryptedMultipartInit"}
+{"Time":"2026-11-06T21:27:17.7303189+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestEncryptedMultipartInit","Output":"=== RUN   TestEncryptedMultipartInit\n"}
+{"Time":"2026-11-06T21:27:17.7303189+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestEncryptedMultipartInit","Output":"--- PASS: TestEncryptedMultipartInit (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7303189+07:00","Action":"pass","Package":"go-vod/internal/drm","Test":"TestEncryptedMultipartInit","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7303189+07:00","Action":"run","Package":"go-vod/internal/drm","Test":"TestCENCNISTCTRVector"}
+{"Time":"2026-11-06T21:27:17.7303189+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestCENCNISTCTRVector","Output":"=== RUN   TestCENCNISTCTRVector\n"}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestCENCNISTCTRVector","Output":"--- PASS: TestCENCNISTCTRVector (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"pass","Package":"go-vod/internal/drm","Test":"TestCENCNISTCTRVector","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"run","Package":"go-vod/internal/drm","Test":"TestAES128NISTPrefixAndPadding"}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestAES128NISTPrefixAndPadding","Output":"=== RUN   TestAES128NISTPrefixAndPadding\n"}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestAES128NISTPrefixAndPadding","Output":"--- PASS: TestAES128NISTPrefixAndPadding (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"pass","Package":"go-vod/internal/drm","Test":"TestAES128NISTPrefixAndPadding","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"run","Package":"go-vod/internal/drm","Test":"TestCBCSPatternAndSubsamples"}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestCBCSPatternAndSubsamples","Output":"=== RUN   TestCBCSPatternAndSubsamples\n"}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestCBCSPatternAndSubsamples","Output":"--- PASS: TestCBCSPatternAndSubsamples (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"pass","Package":"go-vod/internal/drm","Test":"TestCBCSPatternAndSubsamples","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"run","Package":"go-vod/internal/drm","Test":"TestLazyMovieEncryption"}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestLazyMovieEncryption","Output":"=== RUN   TestLazyMovieEncryption\n"}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestLazyMovieEncryption","Output":"--- PASS: TestLazyMovieEncryption (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"pass","Package":"go-vod/internal/drm","Test":"TestLazyMovieEncryption","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"run","Package":"go-vod/internal/drm","Test":"TestCBCSourceRandomAccess"}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestCBCSourceRandomAccess","Output":"=== RUN   TestCBCSourceRandomAccess\n"}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"output","Package":"go-vod/internal/drm","Test":"TestCBCSourceRandomAccess","Output":"--- PASS: TestCBCSourceRandomAccess (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"pass","Package":"go-vod/internal/drm","Test":"TestCBCSourceRandomAccess","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7308501+07:00","Action":"output","Package":"go-vod/internal/drm","Output":"PASS\n"}
+{"Time":"2026-11-06T21:27:17.7325218+07:00","Action":"output","Package":"go-vod/internal/drm","Output":"ok  \tgo-vod/internal/drm\t2.070s\n"}
+{"Time":"2026-11-06T21:27:17.7325218+07:00","Action":"pass","Package":"go-vod/internal/drm","Elapsed":2.071}
+{"Time":"2026-11-06T21:27:17.7657183+07:00","Action":"run","Package":"go-vod/internal/subtitles","Test":"TestWebVTTHeaderStylesSurviveSegmentation"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"TestWebVTTHeaderStylesSurviveSegmentation","Output":"=== RUN   TestWebVTTHeaderStylesSurviveSegmentation\n"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"TestWebVTTHeaderStylesSurviveSegmentation","Output":"--- PASS: TestWebVTTHeaderStylesSurviveSegmentation (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"pass","Package":"go-vod/internal/subtitles","Test":"TestWebVTTHeaderStylesSurviveSegmentation","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"run","Package":"go-vod/internal/subtitles","Test":"TestSRTUTF16AndSegmentCrossing"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"TestSRTUTF16AndSegmentCrossing","Output":"=== RUN   TestSRTUTF16AndSegmentCrossing\n"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"TestSRTUTF16AndSegmentCrossing","Output":"--- PASS: TestSRTUTF16AndSegmentCrossing (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"pass","Package":"go-vod/internal/subtitles","Test":"TestSRTUTF16AndSegmentCrossing","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"run","Package":"go-vod/internal/subtitles","Test":"TestTTMLInheritedTimingAndLineBreaks"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"TestTTMLInheritedTimingAndLineBreaks","Output":"=== RUN   TestTTMLInheritedTimingAndLineBreaks\n"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"TestTTMLInheritedTimingAndLineBreaks","Output":"--- PASS: TestTTMLInheritedTimingAndLineBreaks (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"pass","Package":"go-vod/internal/subtitles","Test":"TestTTMLInheritedTimingAndLineBreaks","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"run","Package":"go-vod/internal/subtitles","Test":"TestTTMLLegacyTextFlattening"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"TestTTMLLegacyTextFlattening","Output":"=== RUN   TestTTMLLegacyTextFlattening\n"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"TestTTMLLegacyTextFlattening","Output":"--- PASS: TestTTMLLegacyTextFlattening (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"pass","Package":"go-vod/internal/subtitles","Test":"TestTTMLLegacyTextFlattening","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"run","Package":"go-vod/internal/subtitles","Test":"TestCAPAndMalformed"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"TestCAPAndMalformed","Output":"=== RUN   TestCAPAndMalformed\n"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"TestCAPAndMalformed","Output":"--- PASS: TestCAPAndMalformed (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"pass","Package":"go-vod/internal/subtitles","Test":"TestCAPAndMalformed","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"run","Package":"go-vod/internal/subtitles","Test":"FuzzSubtitle"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"FuzzSubtitle","Output":"=== RUN   FuzzSubtitle\n"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"run","Package":"go-vod/internal/subtitles","Test":"FuzzSubtitle/seed#0"}
+{"Time":"2026-11-06T21:27:17.7662646+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"FuzzSubtitle/seed#0","Output":"=== RUN   FuzzSubtitle/seed#0\n"}
+{"Time":"2026-11-06T21:27:17.7667981+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"FuzzSubtitle/seed#0","Output":"--- PASS: FuzzSubtitle/seed#0 (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7667981+07:00","Action":"pass","Package":"go-vod/internal/subtitles","Test":"FuzzSubtitle/seed#0","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7667981+07:00","Action":"run","Package":"go-vod/internal/subtitles","Test":"FuzzSubtitle/seed#1"}
+{"Time":"2026-11-06T21:27:17.7667981+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"FuzzSubtitle/seed#1","Output":"=== RUN   FuzzSubtitle/seed#1\n"}
+{"Time":"2026-11-06T21:27:17.7667981+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"FuzzSubtitle/seed#1","Output":"--- PASS: FuzzSubtitle/seed#1 (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7667981+07:00","Action":"pass","Package":"go-vod/internal/subtitles","Test":"FuzzSubtitle/seed#1","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7667981+07:00","Action":"output","Package":"go-vod/internal/subtitles","Test":"FuzzSubtitle","Output":"--- PASS: FuzzSubtitle (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.7667981+07:00","Action":"pass","Package":"go-vod/internal/subtitles","Test":"FuzzSubtitle","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.7667981+07:00","Action":"output","Package":"go-vod/internal/subtitles","Output":"PASS\n"}
+{"Time":"2026-11-06T21:27:17.7689064+07:00","Action":"output","Package":"go-vod/internal/subtitles","Output":"ok  \tgo-vod/internal/subtitles\t0.873s\n"}
+{"Time":"2026-11-06T21:27:17.7689064+07:00","Action":"pass","Package":"go-vod/internal/subtitles","Elapsed":0.873}
+{"Time":"2026-11-06T21:27:17.8563844+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"TestVersionClipAndHDSPrefixSelectors"}
+{"Time":"2026-11-06T21:27:17.8563844+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestVersionClipAndHDSPrefixSelectors","Output":"=== RUN   TestVersionClipAndHDSPrefixSelectors\n"}
+{"Time":"2026-11-06T21:27:17.8563844+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestVersionClipAndHDSPrefixSelectors","Output":"--- PASS: TestVersionClipAndHDSPrefixSelectors (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.8563844+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"TestVersionClipAndHDSPrefixSelectors","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.8563844+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"TestMappingLiveValidation"}
+{"Time":"2026-11-06T21:27:17.8563844+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestMappingLiveValidation","Output":"=== RUN   TestMappingLiveValidation\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestMappingLiveValidation","Output":"--- PASS: TestMappingLiveValidation (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"TestMappingLiveValidation","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"TestImageAndVolumeSelectors"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestImageAndVolumeSelectors","Output":"=== RUN   TestImageAndVolumeSelectors\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestImageAndVolumeSelectors","Output":"--- PASS: TestImageAndVolumeSelectors (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"TestImageAndVolumeSelectors","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"TestMixedSequenceGroupsAndTimingSelectors"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestMixedSequenceGroupsAndTimingSelectors","Output":"=== RUN   TestMixedSequenceGroupsAndTimingSelectors\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestMixedSequenceGroupsAndTimingSelectors","Output":"--- PASS: TestMixedSequenceGroupsAndTimingSelectors (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"TestMixedSequenceGroupsAndTimingSelectors","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"TestDecodeDynamicMapping"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestDecodeDynamicMapping","Output":"=== RUN   TestDecodeDynamicMapping\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestDecodeDynamicMapping","Output":"--- PASS: TestDecodeDynamicMapping (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"TestDecodeDynamicMapping","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"TestDecodeDynamicMappingRejectsMalformed"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestDecodeDynamicMappingRejectsMalformed","Output":"=== RUN   TestDecodeDynamicMappingRejectsMalformed\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestDecodeDynamicMappingRejectsMalformed","Output":"--- PASS: TestDecodeDynamicMappingRejectsMalformed (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"TestDecodeDynamicMappingRejectsMalformed","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"TestLegacySelectors"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestLegacySelectors","Output":"=== RUN   TestLegacySelectors\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestLegacySelectors","Output":"--- PASS: TestLegacySelectors (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"TestLegacySelectors","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"TestInvalidRequests"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestInvalidRequests","Output":"=== RUN   TestInvalidRequests\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestInvalidRequests","Output":"--- PASS: TestInvalidRequests (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"TestInvalidRequests","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"TestAllSequencesAndClipValidation"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestAllSequencesAndClipValidation","Output":"=== RUN   TestAllSequencesAndClipValidation\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestAllSequencesAndClipValidation","Output":"--- PASS: TestAllSequencesAndClipValidation (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"TestAllSequencesAndClipValidation","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"TestOverlayMatchesCObjectArrayRules"}
+{"Time":"2026-11-06T21:27:17.8569326+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestOverlayMatchesCObjectArrayRules","Output":"=== RUN   TestOverlayMatchesCObjectArrayRules\n"}
+{"Time":"2026-11-06T21:27:17.8585777+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"TestOverlayMatchesCObjectArrayRules","Output":"--- PASS: TestOverlayMatchesCObjectArrayRules (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.8585777+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"TestOverlayMatchesCObjectArrayRules","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.8585777+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"FuzzDecodeDynamicMapping"}
+{"Time":"2026-11-06T21:27:17.8585777+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"FuzzDecodeDynamicMapping","Output":"=== RUN   FuzzDecodeDynamicMapping\n"}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"FuzzDecodeDynamicMapping/seed#0"}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"FuzzDecodeDynamicMapping/seed#0","Output":"=== RUN   FuzzDecodeDynamicMapping/seed#0\n"}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"FuzzDecodeDynamicMapping/seed#0","Output":"--- PASS: FuzzDecodeDynamicMapping/seed#0 (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"FuzzDecodeDynamicMapping/seed#0","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"FuzzDecodeDynamicMapping/seed#1"}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"FuzzDecodeDynamicMapping/seed#1","Output":"=== RUN   FuzzDecodeDynamicMapping/seed#1\n"}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"FuzzDecodeDynamicMapping/seed#1","Output":"--- PASS: FuzzDecodeDynamicMapping/seed#1 (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"FuzzDecodeDynamicMapping/seed#1","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"FuzzDecodeDynamicMapping","Output":"--- PASS: FuzzDecodeDynamicMapping (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"FuzzDecodeDynamicMapping","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"FuzzRequest"}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"FuzzRequest","Output":"=== RUN   FuzzRequest\n"}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"run","Package":"go-vod/internal/mapping","Test":"FuzzRequest/seed#0"}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"FuzzRequest/seed#0","Output":"=== RUN   FuzzRequest/seed#0\n"}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"FuzzRequest/seed#0","Output":"--- PASS: FuzzRequest/seed#0 (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"FuzzRequest/seed#0","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"output","Package":"go-vod/internal/mapping","Test":"FuzzRequest","Output":"--- PASS: FuzzRequest (0.00s)\n"}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"pass","Package":"go-vod/internal/mapping","Test":"FuzzRequest","Elapsed":0}
+{"Time":"2026-11-06T21:27:17.859129+07:00","Action":"output","Package":"go-vod/internal/mapping","Output":"PASS\n"}
+{"Time":"2026-11-06T21:27:17.8614816+07:00","Action":"output","Package":"go-vod/internal/mapping","Output":"ok  \tgo-vod/internal/mapping\t0.967s\n"}
+{"Time":"2026-11-06T21:27:17.8614816+07:00","Action":"pass","Package":"go-vod/internal/mapping","Elapsed":0.967}
+{"Time":"2026-11-06T21:27:18.0805176+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestParseSampleTables"}
+{"Time":"2026-11-06T21:27:18.0805176+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestParseSampleTables","Output":"=== RUN   TestParseSampleTables\n"}
+{"Time":"2026-11-06T21:27:18.0810719+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestParseSampleTables","Output":"--- PASS: TestParseSampleTables (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.0810719+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestParseSampleTables","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.0810719+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestParseLimitsAndTruncation"}
+{"Time":"2026-11-06T21:27:18.0810719+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestParseLimitsAndTruncation","Output":"=== RUN   TestParseLimitsAndTruncation\n"}
+{"Time":"2026-11-06T21:27:18.0810719+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestParseLimitsAndTruncation","Output":"--- PASS: TestParseLimitsAndTruncation (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.0810719+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestParseLimitsAndTruncation","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.0810719+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestLegacySourceTiming"}
+{"Time":"2026-11-06T21:27:18.0810719+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestLegacySourceTiming","Output":"=== RUN   TestLegacySourceTiming\n"}
+{"Time":"2026-11-06T21:27:18.0810719+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestLegacySourceTiming","Output":"--- PASS: TestLegacySourceTiming (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.0810719+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestLegacySourceTiming","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.0810719+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestCompressedMovie"}
+{"Time":"2026-11-06T21:27:18.0810719+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestCompressedMovie","Output":"=== RUN   TestCompressedMovie\n"}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestCompressedMovie","Output":"--- PASS: TestCompressedMovie (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestCompressedMovie","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestESDSCodecAndChannelTypes"}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestESDSCodecAndChannelTypes","Output":"=== RUN   TestESDSCodecAndChannelTypes\n"}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestESDSCodecAndChannelTypes","Output":"--- PASS: TestESDSCodecAndChannelTypes (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestESDSCodecAndChannelTypes","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestEditListPrerollSegment"}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestEditListPrerollSegment","Output":"=== RUN   TestEditListPrerollSegment\n"}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestEditListPrerollSegment","Output":"--- PASS: TestEditListPrerollSegment (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestEditListPrerollSegment","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestSelectIndexesAndLanguages"}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestSelectIndexesAndLanguages","Output":"=== RUN   TestSelectIndexesAndLanguages\n"}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestSelectIndexesAndLanguages","Output":"--- PASS: TestSelectIndexesAndLanguages (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestSelectIndexesAndLanguages","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestSelectRetainsOriginalOrdinal"}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestSelectRetainsOriginalOrdinal","Output":"=== RUN   TestSelectRetainsOriginalOrdinal\n"}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestSelectRetainsOriginalOrdinal","Output":"--- PASS: TestSelectRetainsOriginalOrdinal (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.0816064+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestSelectRetainsOriginalOrdinal","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.0821359+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestDiscontinuousCodecViews"}
+{"Time":"2026-11-06T21:27:18.0821359+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestDiscontinuousCodecViews","Output":"=== RUN   TestDiscontinuousCodecViews\n"}
+{"Time":"2026-11-06T21:27:18.0821359+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestDiscontinuousCodecViews","Output":"--- PASS: TestDiscontinuousCodecViews (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.0821359+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestDiscontinuousCodecViews","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.0821359+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestFFmpegMP4Variants"}
+{"Time":"2026-11-06T21:27:18.0821359+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestFFmpegMP4Variants","Output":"=== RUN   TestFFmpegMP4Variants\n"}
+{"Time":"2026-11-06T21:27:18.0925483+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestFFmpegMP4Variants/ordinary"}
+{"Time":"2026-11-06T21:27:18.0925483+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestFFmpegMP4Variants/ordinary","Output":"=== RUN   TestFFmpegMP4Variants/ordinary\n"}
+{"Time":"2026-11-06T21:27:18.1948919+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestFFmpegMP4Variants/ordinary","Output":"--- PASS: TestFFmpegMP4Variants/ordinary (0.10s)\n"}
+{"Time":"2026-11-06T21:27:18.1948919+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestFFmpegMP4Variants/ordinary","Elapsed":0.1}
+{"Time":"2026-11-06T21:27:18.1948919+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestFFmpegMP4Variants/fragmented"}
+{"Time":"2026-11-06T21:27:18.1948919+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestFFmpegMP4Variants/fragmented","Output":"=== RUN   TestFFmpegMP4Variants/fragmented\n"}
+{"Time":"2026-11-06T21:27:18.2826911+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestIndependentDecode"}
+{"Time":"2026-11-06T21:27:18.2826911+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestIndependentDecode","Output":"=== RUN   TestIndependentDecode\n"}
+{"Time":"2026-11-06T21:27:18.2843064+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestFFmpegMP4Variants/fragmented","Output":"--- PASS: TestFFmpegMP4Variants/fragmented (0.09s)\n"}
+{"Time":"2026-11-06T21:27:18.2843064+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestFFmpegMP4Variants/fragmented","Elapsed":0.09}
+{"Time":"2026-11-06T21:27:18.2843064+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestFFmpegMP4Variants","Output":"--- PASS: TestFFmpegMP4Variants (0.20s)\n"}
+{"Time":"2026-11-06T21:27:18.2843064+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestFFmpegMP4Variants","Elapsed":0.2}
+{"Time":"2026-11-06T21:27:18.2843064+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestParserAllocationAndDurationBudgets"}
+{"Time":"2026-11-06T21:27:18.2843064+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestParserAllocationAndDurationBudgets","Output":"=== RUN   TestParserAllocationAndDurationBudgets\n"}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestParserAllocationAndDurationBudgets","Output":"--- PASS: TestParserAllocationAndDurationBudgets (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestParserAllocationAndDurationBudgets","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestOptionalTrackLabelsAndEditList"}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestOptionalTrackLabelsAndEditList","Output":"=== RUN   TestOptionalTrackLabelsAndEditList\n"}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestOptionalTrackLabelsAndEditList","Output":"--- PASS: TestOptionalTrackLabelsAndEditList (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestOptionalTrackLabelsAndEditList","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestTimestampRescaleExtremeValues"}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestTimestampRescaleExtremeValues","Output":"=== RUN   TestTimestampRescaleExtremeValues\n"}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestTimestampRescaleExtremeValues","Output":"--- PASS: TestTimestampRescaleExtremeValues (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestTimestampRescaleExtremeValues","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestSegmentFrameLimit"}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestSegmentFrameLimit","Output":"=== RUN   TestSegmentFrameLimit\n"}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestSegmentFrameLimit","Output":"--- PASS: TestSegmentFrameLimit (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestSegmentFrameLimit","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestVFRBFrameSourceMatchesDemuxer"}
+{"Time":"2026-11-06T21:27:18.2848377+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestVFRBFrameSourceMatchesDemuxer","Output":"=== RUN   TestVFRBFrameSourceMatchesDemuxer\n"}
+{"Time":"2026-11-06T21:27:18.357763+07:00","Action":"run","Package":"go-vod/internal/source","Test":"TestLocalChangeDuringRead"}
+{"Time":"2026-11-06T21:27:18.3582996+07:00","Action":"output","Package":"go-vod/internal/source","Test":"TestLocalChangeDuringRead","Output":"=== RUN   TestLocalChangeDuringRead\n"}
+{"Time":"2026-11-06T21:27:18.3713954+07:00","Action":"output","Package":"go-vod/internal/source","Test":"TestLocalChangeDuringRead","Output":"--- PASS: TestLocalChangeDuringRead (0.01s)\n"}
+{"Time":"2026-11-06T21:27:18.3713954+07:00","Action":"pass","Package":"go-vod/internal/source","Test":"TestLocalChangeDuringRead","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:18.3713954+07:00","Action":"run","Package":"go-vod/internal/source","Test":"TestRemoteRangesAndValidator"}
+{"Time":"2026-11-06T21:27:18.3713954+07:00","Action":"output","Package":"go-vod/internal/source","Test":"TestRemoteRangesAndValidator","Output":"=== RUN   TestRemoteRangesAndValidator\n"}
+{"Time":"2026-11-06T21:27:18.3829885+07:00","Action":"output","Package":"go-vod/internal/source","Test":"TestRemoteRangesAndValidator","Output":"--- PASS: TestRemoteRangesAndValidator (0.01s)\n"}
+{"Time":"2026-11-06T21:27:18.3829885+07:00","Action":"pass","Package":"go-vod/internal/source","Test":"TestRemoteRangesAndValidator","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:18.3829885+07:00","Action":"run","Package":"go-vod/internal/source","Test":"TestOriginIgnoresRange"}
+{"Time":"2026-11-06T21:27:18.3829885+07:00","Action":"output","Package":"go-vod/internal/source","Test":"TestOriginIgnoresRange","Output":"=== RUN   TestOriginIgnoresRange\n"}
+{"Time":"2026-11-06T21:27:18.384297+07:00","Action":"output","Package":"go-vod/internal/source","Test":"TestOriginIgnoresRange","Output":"--- PASS: TestOriginIgnoresRange (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.384297+07:00","Action":"pass","Package":"go-vod/internal/source","Test":"TestOriginIgnoresRange","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.384297+07:00","Action":"run","Package":"go-vod/internal/source","Test":"TestRootTraversal"}
+{"Time":"2026-11-06T21:27:18.384297+07:00","Action":"output","Package":"go-vod/internal/source","Test":"TestRootTraversal","Output":"=== RUN   TestRootTraversal\n"}
+{"Time":"2026-11-06T21:27:18.3963508+07:00","Action":"output","Package":"go-vod/internal/source","Test":"TestRootTraversal","Output":"--- PASS: TestRootTraversal (0.01s)\n"}
+{"Time":"2026-11-06T21:27:18.3963508+07:00","Action":"pass","Package":"go-vod/internal/source","Test":"TestRootTraversal","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:18.3963508+07:00","Action":"run","Package":"go-vod/internal/source","Test":"TestRanges"}
+{"Time":"2026-11-06T21:27:18.3963508+07:00","Action":"output","Package":"go-vod/internal/source","Test":"TestRanges","Output":"=== RUN   TestRanges\n"}
+{"Time":"2026-11-06T21:27:18.3963508+07:00","Action":"output","Package":"go-vod/internal/source","Test":"TestRanges","Output":"--- PASS: TestRanges (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.3963508+07:00","Action":"pass","Package":"go-vod/internal/source","Test":"TestRanges","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.3963508+07:00","Action":"output","Package":"go-vod/internal/source","Output":"PASS\n"}
+{"Time":"2026-11-06T21:27:18.406102+07:00","Action":"output","Package":"go-vod/internal/source","Output":"ok  \tgo-vod/internal/source\t1.510s\n"}
+{"Time":"2026-11-06T21:27:18.406102+07:00","Action":"pass","Package":"go-vod/internal/source","Elapsed":1.51}
+{"Time":"2026-11-06T21:27:18.4237353+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestAnamorphicSourceThumbnail"}
+{"Time":"2026-11-06T21:27:18.4242608+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestAnamorphicSourceThumbnail","Output":"=== RUN   TestAnamorphicSourceThumbnail\n"}
+{"Time":"2026-11-06T21:27:18.444908+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestVFRBFrameSourceMatchesDemuxer","Output":"--- PASS: TestVFRBFrameSourceMatchesDemuxer (0.16s)\n"}
+{"Time":"2026-11-06T21:27:18.4454342+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestVFRBFrameSourceMatchesDemuxer","Elapsed":0.16}
+{"Time":"2026-11-06T21:27:18.4454342+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestMP3InMP4Source"}
+{"Time":"2026-11-06T21:27:18.4454342+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestMP3InMP4Source","Output":"=== RUN   TestMP3InMP4Source\n"}
+{"Time":"2026-11-06T21:27:18.4502398+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/progressive"}
+{"Time":"2026-11-06T21:27:18.4502398+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/progressive","Output":"=== RUN   TestIndependentDecode/progressive\n"}
+{"Time":"2026-11-06T21:27:18.5892733+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/progressive","Output":"--- PASS: TestIndependentDecode/progressive (0.14s)\n"}
+{"Time":"2026-11-06T21:27:18.5892733+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/progressive","Elapsed":0.14}
+{"Time":"2026-11-06T21:27:18.5892733+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/fragmented"}
+{"Time":"2026-11-06T21:27:18.5892733+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/fragmented","Output":"=== RUN   TestIndependentDecode/fragmented\n"}
+{"Time":"2026-11-06T21:27:18.6434487+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestAnamorphicSourceThumbnail","Output":"--- PASS: TestAnamorphicSourceThumbnail (0.22s)\n"}
+{"Time":"2026-11-06T21:27:18.6434487+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestAnamorphicSourceThumbnail","Elapsed":0.22}
+{"Time":"2026-11-06T21:27:18.6434487+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestThumbnailGOPWindow"}
+{"Time":"2026-11-06T21:27:18.6434487+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestThumbnailGOPWindow","Output":"=== RUN   TestThumbnailGOPWindow\n"}
+{"Time":"2026-11-06T21:27:18.6434487+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestThumbnailGOPWindow","Output":"--- PASS: TestThumbnailGOPWindow (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.6434487+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestThumbnailGOPWindow","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.6434487+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestLegacyVolumeWindows"}
+{"Time":"2026-11-06T21:27:18.6434487+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestLegacyVolumeWindows","Output":"=== RUN   TestLegacyVolumeWindows\n"}
+{"Time":"2026-11-06T21:27:18.6434487+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestLegacyVolumeWindows","Output":"--- PASS: TestLegacyVolumeWindows (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.6434487+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestLegacyVolumeWindows","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.6434487+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestSpriteVTTGeometry"}
+{"Time":"2026-11-06T21:27:18.6434487+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestSpriteVTTGeometry","Output":"=== RUN   TestSpriteVTTGeometry\n"}
+{"Time":"2026-11-06T21:27:18.6439699+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestSpriteVTTGeometry","Output":"--- PASS: TestSpriteVTTGeometry (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.6445101+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestSpriteVTTGeometry","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.6445101+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestThumbnailPixelAspectRatio"}
+{"Time":"2026-11-06T21:27:18.6445101+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestThumbnailPixelAspectRatio","Output":"=== RUN   TestThumbnailPixelAspectRatio\n"}
+{"Time":"2026-11-06T21:27:18.6445101+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestThumbnailPixelAspectRatio","Output":"--- PASS: TestThumbnailPixelAspectRatio (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.6445101+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestThumbnailPixelAspectRatio","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.6445101+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestThumbnailClosestKeyframe"}
+{"Time":"2026-11-06T21:27:18.6445101+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestThumbnailClosestKeyframe","Output":"=== RUN   TestThumbnailClosestKeyframe\n"}
+{"Time":"2026-11-06T21:27:18.6445101+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestThumbnailClosestKeyframe","Output":"--- PASS: TestThumbnailClosestKeyframe (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.6445101+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestThumbnailClosestKeyframe","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.6445101+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestCancellationAndMissingExecutable"}
+{"Time":"2026-11-06T21:27:18.6445101+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestCancellationAndMissingExecutable","Output":"=== RUN   TestCancellationAndMissingExecutable\n"}
+{"Time":"2026-11-06T21:27:18.6701956+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestCancellationAndMissingExecutable","Output":"--- PASS: TestCancellationAndMissingExecutable (0.03s)\n"}
+{"Time":"2026-11-06T21:27:18.6701956+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestCancellationAndMissingExecutable","Elapsed":0.03}
+{"Time":"2026-11-06T21:27:18.6701956+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms"}
+{"Time":"2026-11-06T21:27:18.6701956+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms","Output":"=== RUN   TestFFmpegTransforms\n"}
+{"Time":"2026-11-06T21:27:18.6765734+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestMP3InMP4Source","Output":"--- PASS: TestMP3InMP4Source (0.23s)\n"}
+{"Time":"2026-11-06T21:27:18.6765734+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"TestMP3InMP4Source","Elapsed":0.23}
+{"Time":"2026-11-06T21:27:18.6765734+07:00","Action":"run","Package":"go-vod/internal/media","Test":"TestLegacyMediaDecodedOracle"}
+{"Time":"2026-11-06T21:27:18.6765734+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestLegacyMediaDecodedOracle","Output":"=== RUN   TestLegacyMediaDecodedOracle\n"}
+{"Time":"2026-11-06T21:27:18.6765734+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestLegacyMediaDecodedOracle","Output":"    legacy_oracle_test.go:22: GO_VOD_ORACLE_URL is not configured\n"}
+{"Time":"2026-11-06T21:27:18.6770988+07:00","Action":"output","Package":"go-vod/internal/media","Test":"TestLegacyMediaDecodedOracle","Output":"--- SKIP: TestLegacyMediaDecodedOracle (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.6770988+07:00","Action":"skip","Package":"go-vod/internal/media","Test":"TestLegacyMediaDecodedOracle","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.6776352+07:00","Action":"run","Package":"go-vod/internal/media","Test":"FuzzParseMP4"}
+{"Time":"2026-11-06T21:27:18.6776352+07:00","Action":"output","Package":"go-vod/internal/media","Test":"FuzzParseMP4","Output":"=== RUN   FuzzParseMP4\n"}
+{"Time":"2026-11-06T21:27:18.6776352+07:00","Action":"run","Package":"go-vod/internal/media","Test":"FuzzParseMP4/seed#0"}
+{"Time":"2026-11-06T21:27:18.6782223+07:00","Action":"output","Package":"go-vod/internal/media","Test":"FuzzParseMP4/seed#0","Output":"=== RUN   FuzzParseMP4/seed#0\n"}
+{"Time":"2026-11-06T21:27:18.6782223+07:00","Action":"output","Package":"go-vod/internal/media","Test":"FuzzParseMP4/seed#0","Output":"--- PASS: FuzzParseMP4/seed#0 (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.6782223+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"FuzzParseMP4/seed#0","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.6782223+07:00","Action":"run","Package":"go-vod/internal/media","Test":"FuzzParseMP4/seed#1"}
+{"Time":"2026-11-06T21:27:18.6787623+07:00","Action":"output","Package":"go-vod/internal/media","Test":"FuzzParseMP4/seed#1","Output":"=== RUN   FuzzParseMP4/seed#1\n"}
+{"Time":"2026-11-06T21:27:18.6787623+07:00","Action":"output","Package":"go-vod/internal/media","Test":"FuzzParseMP4/seed#1","Output":"--- PASS: FuzzParseMP4/seed#1 (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.6787623+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"FuzzParseMP4/seed#1","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.6787623+07:00","Action":"output","Package":"go-vod/internal/media","Test":"FuzzParseMP4","Output":"--- PASS: FuzzParseMP4 (0.00s)\n"}
+{"Time":"2026-11-06T21:27:18.6787623+07:00","Action":"pass","Package":"go-vod/internal/media","Test":"FuzzParseMP4","Elapsed":0}
+{"Time":"2026-11-06T21:27:18.6787623+07:00","Action":"output","Package":"go-vod/internal/media","Output":"PASS\n"}
+{"Time":"2026-11-06T21:27:18.6824079+07:00","Action":"output","Package":"go-vod/internal/media","Output":"ok  \tgo-vod/internal/media\t1.788s\n"}
+{"Time":"2026-11-06T21:27:18.6824079+07:00","Action":"pass","Package":"go-vod/internal/media","Elapsed":1.788}
+{"Time":"2026-11-06T21:27:18.7072831+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/fragmented","Output":"--- PASS: TestIndependentDecode/fragmented (0.12s)\n"}
+{"Time":"2026-11-06T21:27:18.7072831+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/fragmented","Elapsed":0.12}
+{"Time":"2026-11-06T21:27:18.7072831+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/transport"}
+{"Time":"2026-11-06T21:27:18.7072831+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/transport","Output":"=== RUN   TestIndependentDecode/transport\n"}
+{"Time":"2026-11-06T21:27:18.7142157+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestDRMURLSetUsesOriginalSourceAndBoundedResponses"}
+{"Time":"2026-11-06T21:27:18.7142157+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestDRMURLSetUsesOriginalSourceAndBoundedResponses","Output":"=== RUN   TestDRMURLSetUsesOriginalSourceAndBoundedResponses\n"}
+{"Time":"2026-11-06T21:27:18.7435126+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestDRMURLSetUsesOriginalSourceAndBoundedResponses","Output":"--- PASS: TestDRMURLSetUsesOriginalSourceAndBoundedResponses (0.03s)\n"}
+{"Time":"2026-11-06T21:27:18.7435126+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestDRMURLSetUsesOriginalSourceAndBoundedResponses","Elapsed":0.03}
+{"Time":"2026-11-06T21:27:18.7435126+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestMappedClipSelectionBoundsAndIdentity"}
+{"Time":"2026-11-06T21:27:18.7435126+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestMappedClipSelectionBoundsAndIdentity","Output":"=== RUN   TestMappedClipSelectionBoundsAndIdentity\n"}
+{"Time":"2026-11-06T21:27:18.7985473+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestMappedClipSelectionBoundsAndIdentity","Output":"--- PASS: TestMappedClipSelectionBoundsAndIdentity (0.06s)\n"}
+{"Time":"2026-11-06T21:27:18.7985473+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestMappedClipSelectionBoundsAndIdentity","Elapsed":0.06}
+{"Time":"2026-11-06T21:27:18.7985473+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestLiveGapsIndexesEventAndExpiration"}
+{"Time":"2026-11-06T21:27:18.7985473+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestLiveGapsIndexesEventAndExpiration","Output":"=== RUN   TestLiveGapsIndexesEventAndExpiration\n"}
+{"Time":"2026-11-06T21:27:18.8529457+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/transport","Output":"--- PASS: TestIndependentDecode/transport (0.15s)\n"}
+{"Time":"2026-11-06T21:27:18.8529457+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/transport","Elapsed":0.15}
+{"Time":"2026-11-06T21:27:18.8529457+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/adobe"}
+{"Time":"2026-11-06T21:27:18.8529457+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/adobe","Output":"=== RUN   TestIndependentDecode/adobe\n"}
+{"Time":"2026-11-06T21:27:18.9023032+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestLiveGapsIndexesEventAndExpiration","Output":"--- PASS: TestLiveGapsIndexesEventAndExpiration (0.10s)\n"}
+{"Time":"2026-11-06T21:27:18.9023032+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestLiveGapsIndexesEventAndExpiration","Elapsed":0.1}
+{"Time":"2026-11-06T21:27:18.9023032+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestTimeOffsetUsesSeconds"}
+{"Time":"2026-11-06T21:27:18.9023032+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestTimeOffsetUsesSeconds","Output":"=== RUN   TestTimeOffsetUsesSeconds\n"}
+{"Time":"2026-11-06T21:27:18.9360281+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestTimeOffsetUsesSeconds","Output":"--- PASS: TestTimeOffsetUsesSeconds (0.03s)\n"}
+{"Time":"2026-11-06T21:27:18.9360281+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestTimeOffsetUsesSeconds","Elapsed":0.03}
+{"Time":"2026-11-06T21:27:18.9360281+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestRemoteMetadataRebindAndVersion"}
+{"Time":"2026-11-06T21:27:18.9360281+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestRemoteMetadataRebindAndVersion","Output":"=== RUN   TestRemoteMetadataRebindAndVersion\n"}
+{"Time":"2026-11-06T21:27:19.0104055+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/adobe","Output":"--- PASS: TestIndependentDecode/adobe (0.16s)\n"}
+{"Time":"2026-11-06T21:27:19.0104055+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/adobe","Elapsed":0.16}
+{"Time":"2026-11-06T21:27:19.0109012+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/smooth"}
+{"Time":"2026-11-06T21:27:19.0109012+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/smooth","Output":"=== RUN   TestIndependentDecode/smooth\n"}
+{"Time":"2026-11-06T21:27:19.0861488+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestRemoteMetadataRebindAndVersion","Output":"--- PASS: TestRemoteMetadataRebindAndVersion (0.15s)\n"}
+{"Time":"2026-11-06T21:27:19.0861488+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestRemoteMetadataRebindAndVersion","Elapsed":0.15}
+{"Time":"2026-11-06T21:27:19.0861488+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestEncryptedHTTPSubtitles"}
+{"Time":"2026-11-06T21:27:19.0861488+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestEncryptedHTTPSubtitles","Output":"=== RUN   TestEncryptedHTTPSubtitles\n"}
+{"Time":"2026-11-06T21:27:19.1145104+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestEncryptedHTTPSubtitles","Output":"--- PASS: TestEncryptedHTTPSubtitles (0.03s)\n"}
+{"Time":"2026-11-06T21:27:19.1145104+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestEncryptedHTTPSubtitles","Elapsed":0.03}
+{"Time":"2026-11-06T21:27:19.1145104+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestDynamicSourceHooksNotificationsAndOffset"}
+{"Time":"2026-11-06T21:27:19.1145104+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestDynamicSourceHooksNotificationsAndOffset","Output":"=== RUN   TestDynamicSourceHooksNotificationsAndOffset\n"}
+{"Time":"2026-11-06T21:27:19.1480318+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestDynamicSourceHooksNotificationsAndOffset","Output":"--- PASS: TestDynamicSourceHooksNotificationsAndOffset (0.03s)\n"}
+{"Time":"2026-11-06T21:27:19.1480318+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestDynamicSourceHooksNotificationsAndOffset","Elapsed":0.03}
+{"Time":"2026-11-06T21:27:19.1485425+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestMetadataGateCancellation"}
+{"Time":"2026-11-06T21:27:19.1485425+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestMetadataGateCancellation","Output":"=== RUN   TestMetadataGateCancellation\n"}
+{"Time":"2026-11-06T21:27:19.1515897+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestMetadataGateCancellation","Output":"--- PASS: TestMetadataGateCancellation (0.00s)\n"}
+{"Time":"2026-11-06T21:27:19.1521538+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestMetadataGateCancellation","Elapsed":0}
+{"Time":"2026-11-06T21:27:19.1521538+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestNestedMappedAudioFilters"}
+{"Time":"2026-11-06T21:27:19.1521538+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestNestedMappedAudioFilters","Output":"=== RUN   TestNestedMappedAudioFilters\n"}
+{"Time":"2026-11-06T21:27:19.1801334+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/smooth","Output":"--- PASS: TestIndependentDecode/smooth (0.17s)\n"}
+{"Time":"2026-11-06T21:27:19.1801334+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestIndependentDecode/smooth","Elapsed":0.17}
+{"Time":"2026-11-06T21:27:19.1835512+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestIndependentDecode","Output":"--- PASS: TestIndependentDecode (0.90s)\n"}
+{"Time":"2026-11-06T21:27:19.1840941+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestIndependentDecode","Elapsed":0.9}
+{"Time":"2026-11-06T21:27:19.1840941+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestHDSMoofIndexesRawSamples"}
+{"Time":"2026-11-06T21:27:19.1840941+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestHDSMoofIndexesRawSamples","Output":"=== RUN   TestHDSMoofIndexesRawSamples\n"}
+{"Time":"2026-11-06T21:27:19.4493679+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestIndependentLiveMappingStatus"}
+{"Time":"2026-11-06T21:27:19.4493679+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestIndependentLiveMappingStatus","Output":"=== RUN   TestIndependentLiveMappingStatus\n"}
+{"Time":"2026-11-06T21:27:19.4499034+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestIndependentLiveMappingStatus","Output":"--- PASS: TestIndependentLiveMappingStatus (0.00s)\n"}
+{"Time":"2026-11-06T21:27:19.4499034+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestIndependentLiveMappingStatus","Elapsed":0}
+{"Time":"2026-11-06T21:27:19.4499034+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestSeparateLiveCacheIdentityAndNotificationHits"}
+{"Time":"2026-11-06T21:27:19.4499034+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestSeparateLiveCacheIdentityAndNotificationHits","Output":"=== RUN   TestSeparateLiveCacheIdentityAndNotificationHits\n"}
+{"Time":"2026-11-06T21:27:19.4660313+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/thumbnail"}
+{"Time":"2026-11-06T21:27:19.4660313+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/thumbnail","Output":"=== RUN   TestFFmpegTransforms/thumbnail\n"}
+{"Time":"2026-11-06T21:27:19.6602394+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/thumbnail","Output":"--- PASS: TestFFmpegTransforms/thumbnail (0.19s)\n"}
+{"Time":"2026-11-06T21:27:19.6602394+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/thumbnail","Elapsed":0.19}
+{"Time":"2026-11-06T21:27:19.6602394+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/sprite"}
+{"Time":"2026-11-06T21:27:19.6602394+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/sprite","Output":"=== RUN   TestFFmpegTransforms/sprite\n"}
+{"Time":"2026-11-06T21:27:19.8665617+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/sprite","Output":"--- PASS: TestFFmpegTransforms/sprite (0.21s)\n"}
+{"Time":"2026-11-06T21:27:19.8665617+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/sprite","Elapsed":0.21}
+{"Time":"2026-11-06T21:27:19.8665617+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/volume"}
+{"Time":"2026-11-06T21:27:19.8665617+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/volume","Output":"=== RUN   TestFFmpegTransforms/volume\n"}
+{"Time":"2026-11-06T21:27:19.8790318+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestSeparateLiveCacheIdentityAndNotificationHits","Output":"2026/11/06 21:27:19 INFO request protocol=hls elapsed_ms=30 bytes=37036 cache_hit=false\n"}
+{"Time":"2026-11-06T21:27:19.8963212+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestSeparateLiveCacheIdentityAndNotificationHits","Output":"2026/11/06 21:27:19 INFO request protocol=hls elapsed_ms=16 bytes=37036 cache_hit=true\n"}
+{"Time":"2026-11-06T21:27:19.9097536+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestNestedMappedAudioFilters","Output":"--- PASS: TestNestedMappedAudioFilters (0.76s)\n"}
+{"Time":"2026-11-06T21:27:19.9103133+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestNestedMappedAudioFilters","Elapsed":0.76}
+{"Time":"2026-11-06T21:27:19.9103133+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestManifestEstimatesRemainSeparateFromRequestBoundaries"}
+{"Time":"2026-11-06T21:27:19.9103133+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestManifestEstimatesRemainSeparateFromRequestBoundaries","Output":"=== RUN   TestManifestEstimatesRemainSeparateFromRequestBoundaries\n"}
+{"Time":"2026-11-06T21:27:19.9314008+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestSeparateLiveCacheIdentityAndNotificationHits","Output":"2026/11/06 21:27:19 INFO request protocol=hls elapsed_ms=34 bytes=37036 cache_hit=false\n"}
+{"Time":"2026-11-06T21:27:19.9394161+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestSeparateLiveCacheIdentityAndNotificationHits","Output":"--- PASS: TestSeparateLiveCacheIdentityAndNotificationHits (0.49s)\n"}
+{"Time":"2026-11-06T21:27:19.9394161+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestSeparateLiveCacheIdentityAndNotificationHits","Elapsed":0.49}
+{"Time":"2026-11-06T21:27:19.9394161+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestOptionalLiveCacheAndErrors"}
+{"Time":"2026-11-06T21:27:19.9394161+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestOptionalLiveCacheAndErrors","Output":"=== RUN   TestOptionalLiveCacheAndErrors\n"}
+{"Time":"2026-11-06T21:27:19.9406205+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestManifestEstimatesRemainSeparateFromRequestBoundaries","Output":"--- PASS: TestManifestEstimatesRemainSeparateFromRequestBoundaries (0.03s)\n"}
+{"Time":"2026-11-06T21:27:19.9406205+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestManifestEstimatesRemainSeparateFromRequestBoundaries","Elapsed":0.03}
+{"Time":"2026-11-06T21:27:19.9406205+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestNamedSequenceAndImageTrackSelection"}
+{"Time":"2026-11-06T21:27:19.9406205+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestNamedSequenceAndImageTrackSelection","Output":"=== RUN   TestNamedSequenceAndImageTrackSelection\n"}
+{"Time":"2026-11-06T21:27:19.9411982+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestOptionalLiveCacheAndErrors","Output":"2026/11/06 21:27:19 ERROR request failed protocol_path=hls status=503 error=\"bad mapping\"\n"}
+{"Time":"2026-11-06T21:27:19.9411982+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestOptionalLiveCacheAndErrors","Output":"2026/11/06 21:27:19 ERROR request failed protocol_path=hls status=404 error=\"bad media data\"\n"}
+{"Time":"2026-11-06T21:27:19.9411982+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestOptionalLiveCacheAndErrors","Output":"2026/11/06 21:27:19 ERROR request failed protocol_path=hls status=400 error=\"bad request\"\n"}
+{"Time":"2026-11-06T21:27:19.9434128+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestOptionalLiveCacheAndErrors","Output":"--- PASS: TestOptionalLiveCacheAndErrors (0.00s)\n"}
+{"Time":"2026-11-06T21:27:19.9434128+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestOptionalLiveCacheAndErrors","Elapsed":0}
+{"Time":"2026-11-06T21:27:19.9434128+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHTTPPresentationDelayAndIFrameIndex"}
+{"Time":"2026-11-06T21:27:19.9434128+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPresentationDelayAndIFrameIndex","Output":"=== RUN   TestHTTPPresentationDelayAndIFrameIndex\n"}
+{"Time":"2026-11-06T21:27:19.9663414+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestNamedSequenceAndImageTrackSelection","Output":"--- PASS: TestNamedSequenceAndImageTrackSelection (0.03s)\n"}
+{"Time":"2026-11-06T21:27:19.9663414+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestNamedSequenceAndImageTrackSelection","Elapsed":0.03}
+{"Time":"2026-11-06T21:27:19.9663414+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestSubtitleClipToIntersectsMappingDuration"}
+{"Time":"2026-11-06T21:27:19.9663414+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestSubtitleClipToIntersectsMappingDuration","Output":"=== RUN   TestSubtitleClipToIntersectsMappingDuration\n"}
+{"Time":"2026-11-06T21:27:19.9796243+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestSubtitleClipToIntersectsMappingDuration","Output":"--- PASS: TestSubtitleClipToIntersectsMappingDuration (0.01s)\n"}
+{"Time":"2026-11-06T21:27:19.9796243+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestSubtitleClipToIntersectsMappingDuration","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:19.9796243+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestManifestDefaultsKeepAllSourceTracks"}
+{"Time":"2026-11-06T21:27:19.9796243+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestManifestDefaultsKeepAllSourceTracks","Output":"=== RUN   TestManifestDefaultsKeepAllSourceTracks\n"}
+{"Time":"2026-11-06T21:27:20.0127345+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestHDSMoofIndexesRawSamples","Output":"--- PASS: TestHDSMoofIndexesRawSamples (0.83s)\n"}
+{"Time":"2026-11-06T21:27:20.0127345+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestHDSMoofIndexesRawSamples","Elapsed":0.83}
+{"Time":"2026-11-06T21:27:20.0127345+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestProgressiveRangeReader"}
+{"Time":"2026-11-06T21:27:20.0127345+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestProgressiveRangeReader","Output":"=== RUN   TestProgressiveRangeReader\n"}
+{"Time":"2026-11-06T21:27:20.0419978+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/volume","Output":"--- PASS: TestFFmpegTransforms/volume (0.17s)\n"}
+{"Time":"2026-11-06T21:27:20.0419978+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/volume","Elapsed":0.17}
+{"Time":"2026-11-06T21:27:20.0419978+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/rate_gain"}
+{"Time":"2026-11-06T21:27:20.0419978+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/rate_gain","Output":"=== RUN   TestFFmpegTransforms/rate_gain\n"}
+{"Time":"2026-11-06T21:27:20.0489617+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestManifestDefaultsKeepAllSourceTracks","Output":"--- PASS: TestManifestDefaultsKeepAllSourceTracks (0.07s)\n"}
+{"Time":"2026-11-06T21:27:20.0494826+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestManifestDefaultsKeepAllSourceTracks","Elapsed":0.07}
+{"Time":"2026-11-06T21:27:20.0494826+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestForceContinuousAndVODPolicies"}
+{"Time":"2026-11-06T21:27:20.0494826+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestForceContinuousAndVODPolicies","Output":"=== RUN   TestForceContinuousAndVODPolicies\n"}
+{"Time":"2026-11-06T21:27:20.0916564+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestForceContinuousAndVODPolicies","Output":"--- PASS: TestForceContinuousAndVODPolicies (0.04s)\n"}
+{"Time":"2026-11-06T21:27:20.0916564+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestForceContinuousAndVODPolicies","Elapsed":0.04}
+{"Time":"2026-11-06T21:27:20.0916564+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets"}
+{"Time":"2026-11-06T21:27:20.0916564+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets","Output":"=== RUN   TestIndependentLiveMappingCacheBudgets\n"}
+{"Time":"2026-11-06T21:27:20.0916564+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets/live_only"}
+{"Time":"2026-11-06T21:27:20.0916564+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets/live_only","Output":"=== RUN   TestIndependentLiveMappingCacheBudgets/live_only\n"}
+{"Time":"2026-11-06T21:27:20.0950444+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets/live_only","Output":"--- PASS: TestIndependentLiveMappingCacheBudgets/live_only (0.00s)\n"}
+{"Time":"2026-11-06T21:27:20.0950444+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets/live_only","Elapsed":0}
+{"Time":"2026-11-06T21:27:20.0950444+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets/vod_only"}
+{"Time":"2026-11-06T21:27:20.0950444+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets/vod_only","Output":"=== RUN   TestIndependentLiveMappingCacheBudgets/vod_only\n"}
+{"Time":"2026-11-06T21:27:20.0983337+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets/vod_only","Output":"--- PASS: TestIndependentLiveMappingCacheBudgets/vod_only (0.00s)\n"}
+{"Time":"2026-11-06T21:27:20.0983337+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets/vod_only","Elapsed":0}
+{"Time":"2026-11-06T21:27:20.0983337+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets/both"}
+{"Time":"2026-11-06T21:27:20.0983337+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets/both","Output":"=== RUN   TestIndependentLiveMappingCacheBudgets/both\n"}
+{"Time":"2026-11-06T21:27:20.1109146+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets/both","Output":"--- PASS: TestIndependentLiveMappingCacheBudgets/both (0.01s)\n"}
+{"Time":"2026-11-06T21:27:20.1109146+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets/both","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:20.1109146+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets","Output":"--- PASS: TestIndependentLiveMappingCacheBudgets (0.02s)\n"}
+{"Time":"2026-11-06T21:27:20.1109146+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestIndependentLiveMappingCacheBudgets","Elapsed":0.02}
+{"Time":"2026-11-06T21:27:20.1109146+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestLiveMappingTTLZeroAndSharedDefault"}
+{"Time":"2026-11-06T21:27:20.1109146+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestLiveMappingTTLZeroAndSharedDefault","Output":"=== RUN   TestLiveMappingTTLZeroAndSharedDefault\n"}
+{"Time":"2026-11-06T21:27:20.1155287+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestLiveMappingTTLZeroAndSharedDefault","Output":"--- PASS: TestLiveMappingTTLZeroAndSharedDefault (0.00s)\n"}
+{"Time":"2026-11-06T21:27:20.1155287+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestLiveMappingTTLZeroAndSharedDefault","Elapsed":0}
+{"Time":"2026-11-06T21:27:20.1155287+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestMappingWrapperTemplateOverlayAndHookCache"}
+{"Time":"2026-11-06T21:27:20.1159752+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestMappingWrapperTemplateOverlayAndHookCache","Output":"=== RUN   TestMappingWrapperTemplateOverlayAndHookCache\n"}
+{"Time":"2026-11-06T21:27:20.1365287+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestMappingWrapperTemplateOverlayAndHookCache","Output":"--- PASS: TestMappingWrapperTemplateOverlayAndHookCache (0.02s)\n"}
+{"Time":"2026-11-06T21:27:20.1365287+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestMappingWrapperTemplateOverlayAndHookCache","Elapsed":0.02}
+{"Time":"2026-11-06T21:27:20.1365287+07:00","Action":"run","Package":"go-vod/internal/services","Test":"TestAppliedCompactDynamicMapping"}
+{"Time":"2026-11-06T21:27:20.1365287+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestAppliedCompactDynamicMapping","Output":"=== RUN   TestAppliedCompactDynamicMapping\n"}
+{"Time":"2026-11-06T21:27:20.1590764+07:00","Action":"output","Package":"go-vod/internal/services","Test":"TestAppliedCompactDynamicMapping","Output":"--- PASS: TestAppliedCompactDynamicMapping (0.02s)\n"}
+{"Time":"2026-11-06T21:27:20.1598575+07:00","Action":"pass","Package":"go-vod/internal/services","Test":"TestAppliedCompactDynamicMapping","Elapsed":0.02}
+{"Time":"2026-11-06T21:27:20.1598575+07:00","Action":"output","Package":"go-vod/internal/services","Output":"PASS\n"}
+{"Time":"2026-11-06T21:27:20.1694757+07:00","Action":"output","Package":"go-vod/internal/services","Output":"ok  \tgo-vod/internal/services\t3.273s\n"}
+{"Time":"2026-11-06T21:27:20.1694757+07:00","Action":"pass","Package":"go-vod/internal/services","Elapsed":3.274}
+{"Time":"2026-11-06T21:27:20.3586776+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPresentationDelayAndIFrameIndex","Output":"--- PASS: TestHTTPPresentationDelayAndIFrameIndex (0.41s)\n"}
+{"Time":"2026-11-06T21:27:20.3586776+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHTTPPresentationDelayAndIFrameIndex","Elapsed":0.41}
+{"Time":"2026-11-06T21:27:20.3586776+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestTransformFilenameSelectorsHTTP"}
+{"Time":"2026-11-06T21:27:20.3586776+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestTransformFilenameSelectorsHTTP","Output":"=== RUN   TestTransformFilenameSelectorsHTTP\n"}
+{"Time":"2026-11-06T21:27:20.4622158+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/rate_gain","Output":"--- PASS: TestFFmpegTransforms/rate_gain (0.42s)\n"}
+{"Time":"2026-11-06T21:27:20.4628548+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/rate_gain","Elapsed":0.42}
+{"Time":"2026-11-06T21:27:20.4628548+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/silence_and_mix"}
+{"Time":"2026-11-06T21:27:20.4628548+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/silence_and_mix","Output":"=== RUN   TestFFmpegTransforms/silence_and_mix\n"}
+{"Time":"2026-11-06T21:27:20.4878628+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestProgressiveRangeReader","Output":"--- PASS: TestProgressiveRangeReader (0.48s)\n"}
+{"Time":"2026-11-06T21:27:20.4884463+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestProgressiveRangeReader","Elapsed":0.48}
+{"Time":"2026-11-06T21:27:20.4884463+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestProgressiveLargeLayoutDoesNotReadPayload"}
+{"Time":"2026-11-06T21:27:20.4884463+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestProgressiveLargeLayoutDoesNotReadPayload","Output":"=== RUN   TestProgressiveLargeLayoutDoesNotReadPayload\n"}
+{"Time":"2026-11-06T21:27:20.5056265+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestProgressiveLargeLayoutDoesNotReadPayload","Output":"--- PASS: TestProgressiveLargeLayoutDoesNotReadPayload (0.02s)\n"}
+{"Time":"2026-11-06T21:27:20.5056265+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestProgressiveLargeLayoutDoesNotReadPayload","Elapsed":0.02}
+{"Time":"2026-11-06T21:27:20.5056265+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestDASHSMPTETextFragment"}
+{"Time":"2026-11-06T21:27:20.5056265+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestDASHSMPTETextFragment","Output":"=== RUN   TestDASHSMPTETextFragment\n"}
+{"Time":"2026-11-06T21:27:20.6498418+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestDASHSMPTETextFragment","Output":"--- PASS: TestDASHSMPTETextFragment (0.14s)\n"}
+{"Time":"2026-11-06T21:27:20.6498418+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestDASHSMPTETextFragment","Elapsed":0.14}
+{"Time":"2026-11-06T21:27:20.6498418+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestEncryptionRoundTrip"}
+{"Time":"2026-11-06T21:27:20.6498418+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestEncryptionRoundTrip","Output":"=== RUN   TestEncryptionRoundTrip\n"}
+{"Time":"2026-11-06T21:27:20.9317183+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestEncryptionRoundTrip/cenc"}
+{"Time":"2026-11-06T21:27:20.9317183+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestEncryptionRoundTrip/cenc","Output":"=== RUN   TestEncryptionRoundTrip/cenc\n"}
+{"Time":"2026-11-06T21:27:21.2378823+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestEncryptionRoundTrip/cenc","Output":"--- PASS: TestEncryptionRoundTrip/cenc (0.31s)\n"}
+{"Time":"2026-11-06T21:27:21.2378823+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestEncryptionRoundTrip/cenc","Elapsed":0.31}
+{"Time":"2026-11-06T21:27:21.2378823+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestEncryptionRoundTrip/cbcs"}
+{"Time":"2026-11-06T21:27:21.2384476+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestEncryptionRoundTrip/cbcs","Output":"=== RUN   TestEncryptionRoundTrip/cbcs\n"}
+{"Time":"2026-11-06T21:27:21.2614129+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/silence_and_mix","Output":"--- PASS: TestFFmpegTransforms/silence_and_mix (0.80s)\n"}
+{"Time":"2026-11-06T21:27:21.2614129+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/silence_and_mix","Elapsed":0.8}
+{"Time":"2026-11-06T21:27:21.2614129+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/shifted_gain"}
+{"Time":"2026-11-06T21:27:21.2614129+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/shifted_gain","Output":"=== RUN   TestFFmpegTransforms/shifted_gain\n"}
+{"Time":"2026-11-06T21:27:21.3950602+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestEncryptionRoundTrip/cbcs","Output":"--- PASS: TestEncryptionRoundTrip/cbcs (0.16s)\n"}
+{"Time":"2026-11-06T21:27:21.3950602+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestEncryptionRoundTrip/cbcs","Elapsed":0.16}
+{"Time":"2026-11-06T21:27:21.3970821+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestEncryptionRoundTrip","Output":"--- PASS: TestEncryptionRoundTrip (0.75s)\n"}
+{"Time":"2026-11-06T21:27:21.3970821+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestEncryptionRoundTrip","Elapsed":0.75}
+{"Time":"2026-11-06T21:27:21.3970821+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestHDSSelectiveEncryption"}
+{"Time":"2026-11-06T21:27:21.3970821+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestHDSSelectiveEncryption","Output":"=== RUN   TestHDSSelectiveEncryption\n"}
+{"Time":"2026-11-06T21:27:21.5515017+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/shifted_gain","Output":"--- PASS: TestFFmpegTransforms/shifted_gain (0.29s)\n"}
+{"Time":"2026-11-06T21:27:21.5520647+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/shifted_gain","Elapsed":0.29}
+{"Time":"2026-11-06T21:27:21.5520647+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/failure_cleanup"}
+{"Time":"2026-11-06T21:27:21.5520647+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/failure_cleanup","Output":"=== RUN   TestFFmpegTransforms/failure_cleanup\n"}
+{"Time":"2026-11-06T21:27:21.6658876+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestTransformFilenameSelectorsHTTP","Output":"--- PASS: TestTransformFilenameSelectorsHTTP (1.31s)\n"}
+{"Time":"2026-11-06T21:27:21.6658876+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestTransformFilenameSelectorsHTTP","Elapsed":1.31}
+{"Time":"2026-11-06T21:27:21.6658876+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestPTSDelayClockAndCopyIsolation"}
+{"Time":"2026-11-06T21:27:21.6658876+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestPTSDelayClockAndCopyIsolation","Output":"=== RUN   TestPTSDelayClockAndCopyIsolation\n"}
+{"Time":"2026-11-06T21:27:21.6658876+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestPTSDelayClockAndCopyIsolation","Output":"--- PASS: TestPTSDelayClockAndCopyIsolation (0.00s)\n"}
+{"Time":"2026-11-06T21:27:21.6658876+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestPTSDelayClockAndCopyIsolation","Elapsed":0}
+{"Time":"2026-11-06T21:27:21.6658876+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestMSSOriginalSequenceAndTrackIndex"}
+{"Time":"2026-11-06T21:27:21.6658876+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestMSSOriginalSequenceAndTrackIndex","Output":"=== RUN   TestMSSOriginalSequenceAndTrackIndex\n"}
+{"Time":"2026-11-06T21:27:21.7657811+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestHDSSelectiveEncryption","Output":"--- PASS: TestHDSSelectiveEncryption (0.37s)\n"}
+{"Time":"2026-11-06T21:27:21.7657811+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestHDSSelectiveEncryption","Elapsed":0.37}
+{"Time":"2026-11-06T21:27:21.7657811+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestWebMIndependentDecode"}
+{"Time":"2026-11-06T21:27:21.7657811+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestWebMIndependentDecode","Output":"=== RUN   TestWebMIndependentDecode\n"}
+{"Time":"2026-11-06T21:27:21.7781873+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/failure_cleanup","Output":"--- PASS: TestFFmpegTransforms/failure_cleanup (0.23s)\n"}
+{"Time":"2026-11-06T21:27:21.7781873+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/failure_cleanup","Elapsed":0.23}
+{"Time":"2026-11-06T21:27:21.7781873+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/deadline"}
+{"Time":"2026-11-06T21:27:21.7781873+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/deadline","Output":"=== RUN   TestFFmpegTransforms/deadline\n"}
+{"Time":"2026-11-06T21:27:21.7936955+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/deadline","Output":"--- PASS: TestFFmpegTransforms/deadline (0.02s)\n"}
+{"Time":"2026-11-06T21:27:21.7936955+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms/deadline","Elapsed":0.02}
+{"Time":"2026-11-06T21:27:21.7964452+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms","Output":"--- PASS: TestFFmpegTransforms (3.13s)\n"}
+{"Time":"2026-11-06T21:27:21.7964452+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestFFmpegTransforms","Elapsed":3.13}
+{"Time":"2026-11-06T21:27:21.7964452+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestSourceBridgeRangeAndLifetime"}
+{"Time":"2026-11-06T21:27:21.7964452+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestSourceBridgeRangeAndLifetime","Output":"=== RUN   TestSourceBridgeRangeAndLifetime\n"}
+{"Time":"2026-11-06T21:27:21.9654561+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestMSSOriginalSequenceAndTrackIndex","Output":"--- PASS: TestMSSOriginalSequenceAndTrackIndex (0.30s)\n"}
+{"Time":"2026-11-06T21:27:21.9654561+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestMSSOriginalSequenceAndTrackIndex","Elapsed":0.3}
+{"Time":"2026-11-06T21:27:21.9654561+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestDASHClippedLiveOrigin"}
+{"Time":"2026-11-06T21:27:21.9654561+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestDASHClippedLiveOrigin","Output":"=== RUN   TestDASHClippedLiveOrigin\n"}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestSourceBridgeRangeAndLifetime","Output":"--- PASS: TestSourceBridgeRangeAndLifetime (0.24s)\n"}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestSourceBridgeRangeAndLifetime","Elapsed":0.24}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestScalePreservesInput"}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestScalePreservesInput","Output":"=== RUN   TestScalePreservesInput\n"}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestScalePreservesInput","Output":"--- PASS: TestScalePreservesInput (0.00s)\n"}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestScalePreservesInput","Elapsed":0}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestBridgeClearsAppliedDecodeShift"}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestBridgeClearsAppliedDecodeShift","Output":"=== RUN   TestBridgeClearsAppliedDecodeShift\n"}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestBridgeClearsAppliedDecodeShift","Output":"--- PASS: TestBridgeClearsAppliedDecodeShift (0.00s)\n"}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"pass","Package":"go-vod/internal/transform","Test":"TestBridgeClearsAppliedDecodeShift","Elapsed":0}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"run","Package":"go-vod/internal/transform","Test":"TestVolumeLegacyOracle"}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestVolumeLegacyOracle","Output":"=== RUN   TestVolumeLegacyOracle\n"}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestVolumeLegacyOracle","Output":"    volume_oracle_test.go:20: GO_VOD_ORACLE_URL is not configured\n"}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"output","Package":"go-vod/internal/transform","Test":"TestVolumeLegacyOracle","Output":"--- SKIP: TestVolumeLegacyOracle (0.00s)\n"}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"skip","Package":"go-vod/internal/transform","Test":"TestVolumeLegacyOracle","Elapsed":0}
+{"Time":"2026-11-06T21:27:22.0394942+07:00","Action":"output","Package":"go-vod/internal/transform","Output":"PASS\n"}
+{"Time":"2026-11-06T21:27:22.0450189+07:00","Action":"output","Package":"go-vod/internal/transform","Output":"ok  \tgo-vod/internal/transform\t5.149s\n"}
+{"Time":"2026-11-06T21:27:22.0450189+07:00","Action":"pass","Package":"go-vod/internal/transform","Elapsed":5.149}
+{"Time":"2026-11-06T21:27:22.1332597+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestWebMIndependentDecode/encrypted"}
+{"Time":"2026-11-06T21:27:22.1332597+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestWebMIndependentDecode/encrypted","Output":"=== RUN   TestWebMIndependentDecode/encrypted\n"}
+{"Time":"2026-11-06T21:27:22.2701644+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestWebMIndependentDecode/encrypted","Output":"--- PASS: TestWebMIndependentDecode/encrypted (0.14s)\n"}
+{"Time":"2026-11-06T21:27:22.2707223+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestWebMIndependentDecode/encrypted","Elapsed":0.14}
+{"Time":"2026-11-06T21:27:22.2729519+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestWebMIndependentDecode","Output":"--- PASS: TestWebMIndependentDecode (0.51s)\n"}
+{"Time":"2026-11-06T21:27:22.2729519+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestWebMIndependentDecode","Elapsed":0.51}
+{"Time":"2026-11-06T21:27:22.2729519+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestDASHAV1UsesLegacyWebM"}
+{"Time":"2026-11-06T21:27:22.2729519+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestDASHAV1UsesLegacyWebM","Output":"=== RUN   TestDASHAV1UsesLegacyWebM\n"}
+{"Time":"2026-11-06T21:27:22.3038388+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestDASHClippedLiveOrigin","Output":"--- PASS: TestDASHClippedLiveOrigin (0.34s)\n"}
+{"Time":"2026-11-06T21:27:22.3038388+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestDASHClippedLiveOrigin","Elapsed":0.34}
+{"Time":"2026-11-06T21:27:22.3038388+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestConfiguredTransformGeometryAndStatusMetrics"}
+{"Time":"2026-11-06T21:27:22.3038388+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestConfiguredTransformGeometryAndStatusMetrics","Output":"=== RUN   TestConfiguredTransformGeometryAndStatusMetrics\n"}
+{"Time":"2026-11-06T21:27:22.5445504+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestDASHAV1UsesLegacyWebM","Output":"--- PASS: TestDASHAV1UsesLegacyWebM (0.27s)\n"}
+{"Time":"2026-11-06T21:27:22.5445504+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestDASHAV1UsesLegacyWebM","Elapsed":0.27}
+{"Time":"2026-11-06T21:27:22.5445504+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestPartCodecAndTimestampPreparation"}
+{"Time":"2026-11-06T21:27:22.5445504+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestPartCodecAndTimestampPreparation","Output":"=== RUN   TestPartCodecAndTimestampPreparation\n"}
+{"Time":"2026-11-06T21:27:22.7926137+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestPartCodecAndTimestampPreparation","Output":"--- PASS: TestPartCodecAndTimestampPreparation (0.25s)\n"}
+{"Time":"2026-11-06T21:27:22.7926137+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestPartCodecAndTimestampPreparation","Elapsed":0.25}
+{"Time":"2026-11-06T21:27:22.7926137+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestHLSTransportIFrameRanges"}
+{"Time":"2026-11-06T21:27:22.7926137+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestHLSTransportIFrameRanges","Output":"=== RUN   TestHLSTransportIFrameRanges\n"}
+{"Time":"2026-11-06T21:27:22.9656147+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestConfiguredTransformGeometryAndStatusMetrics","Output":"--- PASS: TestConfiguredTransformGeometryAndStatusMetrics (0.66s)\n"}
+{"Time":"2026-11-06T21:27:22.9656147+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestConfiguredTransformGeometryAndStatusMetrics","Elapsed":0.66}
+{"Time":"2026-11-06T21:27:22.9656147+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHLSExplicitSequenceIVAndRequiredFMP4IV"}
+{"Time":"2026-11-06T21:27:22.9656147+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHLSExplicitSequenceIVAndRequiredFMP4IV","Output":"=== RUN   TestHLSExplicitSequenceIVAndRequiredFMP4IV\n"}
+{"Time":"2026-11-06T21:27:23.2451567+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestHLSTransportIFrameRanges","Output":"--- PASS: TestHLSTransportIFrameRanges (0.45s)\n"}
+{"Time":"2026-11-06T21:27:23.2456857+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestHLSTransportIFrameRanges","Elapsed":0.45}
+{"Time":"2026-11-06T21:27:23.2456857+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets"}
+{"Time":"2026-11-06T21:27:23.2456857+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets","Output":"=== RUN   TestManifestsAndOffsets\n"}
+{"Time":"2026-11-06T21:27:23.52143+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets/mss"}
+{"Time":"2026-11-06T21:27:23.522+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets/mss","Output":"=== RUN   TestManifestsAndOffsets/mss\n"}
+{"Time":"2026-11-06T21:27:23.522+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets/mss","Output":"--- PASS: TestManifestsAndOffsets/mss (0.00s)\n"}
+{"Time":"2026-11-06T21:27:23.522+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets/mss","Elapsed":0}
+{"Time":"2026-11-06T21:27:23.522+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets/dash"}
+{"Time":"2026-11-06T21:27:23.522+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets/dash","Output":"=== RUN   TestManifestsAndOffsets/dash\n"}
+{"Time":"2026-11-06T21:27:23.5225296+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets/dash","Output":"--- PASS: TestManifestsAndOffsets/dash (0.00s)\n"}
+{"Time":"2026-11-06T21:27:23.5225296+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets/dash","Elapsed":0}
+{"Time":"2026-11-06T21:27:23.5225296+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets/hds"}
+{"Time":"2026-11-06T21:27:23.5225296+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets/hds","Output":"=== RUN   TestManifestsAndOffsets/hds\n"}
+{"Time":"2026-11-06T21:27:23.5225296+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets/hds","Output":"--- PASS: TestManifestsAndOffsets/hds (0.00s)\n"}
+{"Time":"2026-11-06T21:27:23.5225296+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets/hds","Elapsed":0}
+{"Time":"2026-11-06T21:27:23.525987+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets","Output":"--- PASS: TestManifestsAndOffsets (0.28s)\n"}
+{"Time":"2026-11-06T21:27:23.525987+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestManifestsAndOffsets","Elapsed":0.28}
+{"Time":"2026-11-06T21:27:23.525987+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestSampleAESHTTPDecode"}
+{"Time":"2026-11-06T21:27:23.5265672+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestSampleAESHTTPDecode","Output":"=== RUN   TestSampleAESHTTPDecode\n"}
+{"Time":"2026-11-06T21:27:23.5265672+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestSampleAESHTTPDecode","Output":"    packager_test.go:769: opt-in player probe: installed FFmpeg fails the same legacy C SAMPLE-AES stream; ciphertext parity and decrypt/decode run separately\n"}
+{"Time":"2026-11-06T21:27:23.5265672+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestSampleAESHTTPDecode","Output":"--- SKIP: TestSampleAESHTTPDecode (0.00s)\n"}
+{"Time":"2026-11-06T21:27:23.5265672+07:00","Action":"skip","Package":"go-vod/internal/packager","Test":"TestSampleAESHTTPDecode","Elapsed":0}
+{"Time":"2026-11-06T21:27:23.5265672+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestSampleAESTransportRoundTrip"}
+{"Time":"2026-11-06T21:27:23.5265672+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestSampleAESTransportRoundTrip","Output":"=== RUN   TestSampleAESTransportRoundTrip\n"}
+{"Time":"2026-11-06T21:27:23.7518171+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHLSExplicitSequenceIVAndRequiredFMP4IV","Output":"--- PASS: TestHLSExplicitSequenceIVAndRequiredFMP4IV (0.79s)\n"}
+{"Time":"2026-11-06T21:27:23.7523829+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHLSExplicitSequenceIVAndRequiredFMP4IV","Elapsed":0.79}
+{"Time":"2026-11-06T21:27:23.7523829+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestPerSequenceDRMKeysAndSingleKeyPolicy"}
+{"Time":"2026-11-06T21:27:23.7523829+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestPerSequenceDRMKeysAndSingleKeyPolicy","Output":"=== RUN   TestPerSequenceDRMKeysAndSingleKeyPolicy\n"}
+{"Time":"2026-11-06T21:27:23.9419606+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestSampleAESTransportRoundTrip","Output":"--- PASS: TestSampleAESTransportRoundTrip (0.42s)\n"}
+{"Time":"2026-11-06T21:27:23.9419606+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestSampleAESTransportRoundTrip","Elapsed":0.42}
+{"Time":"2026-11-06T21:27:23.9419606+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestSequenceSelectorsRoundTrip"}
+{"Time":"2026-11-06T21:27:23.9419606+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestSequenceSelectorsRoundTrip","Output":"=== RUN   TestSequenceSelectorsRoundTrip\n"}
+{"Time":"2026-11-06T21:27:23.9419606+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestSequenceSelectorsRoundTrip","Output":"--- PASS: TestSequenceSelectorsRoundTrip (0.00s)\n"}
+{"Time":"2026-11-06T21:27:23.9419606+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestSequenceSelectorsRoundTrip","Elapsed":0}
+{"Time":"2026-11-06T21:27:23.9419606+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestDASHLegacyVersionTimelines"}
+{"Time":"2026-11-06T21:27:23.9419606+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestDASHLegacyVersionTimelines","Output":"=== RUN   TestDASHLegacyVersionTimelines\n"}
+{"Time":"2026-11-06T21:27:24.3447919+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestPerSequenceDRMKeysAndSingleKeyPolicy","Output":"--- PASS: TestPerSequenceDRMKeysAndSingleKeyPolicy (0.59s)\n"}
+{"Time":"2026-11-06T21:27:24.3453158+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestPerSequenceDRMKeysAndSingleKeyPolicy","Elapsed":0.59}
+{"Time":"2026-11-06T21:27:24.3453158+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestLegacyMalformedStatusAndSubtitleSniffing"}
+{"Time":"2026-11-06T21:27:24.3453158+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestLegacyMalformedStatusAndSubtitleSniffing","Output":"=== RUN   TestLegacyMalformedStatusAndSubtitleSniffing\n"}
+{"Time":"2026-11-06T21:27:24.4039839+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestLegacyMalformedStatusAndSubtitleSniffing","Output":"--- PASS: TestLegacyMalformedStatusAndSubtitleSniffing (0.06s)\n"}
+{"Time":"2026-11-06T21:27:24.4046162+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestLegacyMalformedStatusAndSubtitleSniffing","Elapsed":0.06}
+{"Time":"2026-11-06T21:27:24.4046162+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestLocalFallbackProxiesOriginalRequest"}
+{"Time":"2026-11-06T21:27:24.4046162+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestLocalFallbackProxiesOriginalRequest","Output":"=== RUN   TestLocalFallbackProxiesOriginalRequest\n"}
+{"Time":"2026-11-06T21:27:24.6031295+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestLocalFallbackProxiesOriginalRequest","Output":"--- PASS: TestLocalFallbackProxiesOriginalRequest (0.20s)\n"}
+{"Time":"2026-11-06T21:27:24.6031295+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestLocalFallbackProxiesOriginalRequest","Elapsed":0.2}
+{"Time":"2026-11-06T21:27:24.6031295+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestMappedFallbackPreservesRedirectAndStatus"}
+{"Time":"2026-11-06T21:27:24.6031295+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestMappedFallbackPreservesRedirectAndStatus","Output":"=== RUN   TestMappedFallbackPreservesRedirectAndStatus\n"}
+{"Time":"2026-11-06T21:27:24.6144201+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestMappedFallbackPreservesRedirectAndStatus","Output":"--- PASS: TestMappedFallbackPreservesRedirectAndStatus (0.01s)\n"}
+{"Time":"2026-11-06T21:27:24.6144201+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestMappedFallbackPreservesRedirectAndStatus","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:24.6144201+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestProgressiveRangeBeyondResponseBufferLimit"}
+{"Time":"2026-11-06T21:27:24.6144201+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestProgressiveRangeBeyondResponseBufferLimit","Output":"=== RUN   TestProgressiveRangeBeyondResponseBufferLimit\n"}
+{"Time":"2026-11-06T21:27:24.7333788+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestDASHLegacyVersionTimelines","Output":"--- PASS: TestDASHLegacyVersionTimelines (0.79s)\n"}
+{"Time":"2026-11-06T21:27:24.7333788+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestDASHLegacyVersionTimelines","Elapsed":0.79}
+{"Time":"2026-11-06T21:27:24.7333788+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestHLSExplicitAndImplicitIV"}
+{"Time":"2026-11-06T21:27:24.7333788+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestHLSExplicitAndImplicitIV","Output":"=== RUN   TestHLSExplicitAndImplicitIV\n"}
+{"Time":"2026-11-06T21:27:25.0566763+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestHLSExplicitAndImplicitIV","Output":"--- PASS: TestHLSExplicitAndImplicitIV (0.32s)\n"}
+{"Time":"2026-11-06T21:27:25.057248+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestHLSExplicitAndImplicitIV","Elapsed":0.32}
+{"Time":"2026-11-06T21:27:25.057248+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestDASHSIDX64SizeAndVersion"}
+{"Time":"2026-11-06T21:27:25.057248+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestDASHSIDX64SizeAndVersion","Output":"=== RUN   TestDASHSIDX64SizeAndVersion\n"}
+{"Time":"2026-11-06T21:27:25.057248+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestDASHSIDX64SizeAndVersion","Output":"--- PASS: TestDASHSIDX64SizeAndVersion (0.00s)\n"}
+{"Time":"2026-11-06T21:27:25.057248+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestDASHSIDX64SizeAndVersion","Elapsed":0}
+{"Time":"2026-11-06T21:27:25.057248+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestHLSID3AndAlignPTS"}
+{"Time":"2026-11-06T21:27:25.057248+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestHLSID3AndAlignPTS","Output":"=== RUN   TestHLSID3AndAlignPTS\n"}
+{"Time":"2026-11-06T21:27:25.0633702+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestProgressiveRangeBeyondResponseBufferLimit","Output":"--- PASS: TestProgressiveRangeBeyondResponseBufferLimit (0.45s)\n"}
+{"Time":"2026-11-06T21:27:25.0633702+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestProgressiveRangeBeyondResponseBufferLimit","Elapsed":0.45}
+{"Time":"2026-11-06T21:27:25.0633702+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback"}
+{"Time":"2026-11-06T21:27:25.0633702+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback","Output":"=== RUN   TestHTTPPlayback\n"}
+{"Time":"2026-11-06T21:27:25.4556895+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hls/av.mp4/master.m3u8"}
+{"Time":"2026-11-06T21:27:25.4556895+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hls/av.mp4/master.m3u8","Output":"=== RUN   TestHTTPPlayback//hls/av.mp4/master.m3u8\n"}
+{"Time":"2026-11-06T21:27:25.464835+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hls/av.mp4/master.m3u8","Output":"--- PASS: TestHTTPPlayback//hls/av.mp4/master.m3u8 (0.01s)\n"}
+{"Time":"2026-11-06T21:27:25.464835+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hls/av.mp4/master.m3u8","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:25.464835+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hls/av.mp4/index-v1-a1.m3u8"}
+{"Time":"2026-11-06T21:27:25.464835+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hls/av.mp4/index-v1-a1.m3u8","Output":"=== RUN   TestHTTPPlayback//hls/av.mp4/index-v1-a1.m3u8\n"}
+{"Time":"2026-11-06T21:27:25.4731404+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hls/av.mp4/index-v1-a1.m3u8","Output":"--- PASS: TestHTTPPlayback//hls/av.mp4/index-v1-a1.m3u8 (0.01s)\n"}
+{"Time":"2026-11-06T21:27:25.4731404+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hls/av.mp4/index-v1-a1.m3u8","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:25.4731404+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hls/av.mp4/seg-1-v1-a1.ts"}
+{"Time":"2026-11-06T21:27:25.4731404+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hls/av.mp4/seg-1-v1-a1.ts","Output":"=== RUN   TestHTTPPlayback//hls/av.mp4/seg-1-v1-a1.ts\n"}
+{"Time":"2026-11-06T21:27:25.4844511+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hls/av.mp4/seg-1-v1-a1.ts","Output":"--- PASS: TestHTTPPlayback//hls/av.mp4/seg-1-v1-a1.ts (0.01s)\n"}
+{"Time":"2026-11-06T21:27:25.4850561+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hls/av.mp4/seg-1-v1-a1.ts","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:25.4850561+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//dash/av.mp4/manifest.mpd"}
+{"Time":"2026-11-06T21:27:25.4850561+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//dash/av.mp4/manifest.mpd","Output":"=== RUN   TestHTTPPlayback//dash/av.mp4/manifest.mpd\n"}
+{"Time":"2026-11-06T21:27:25.4917984+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//dash/av.mp4/manifest.mpd","Output":"--- PASS: TestHTTPPlayback//dash/av.mp4/manifest.mpd (0.01s)\n"}
+{"Time":"2026-11-06T21:27:25.4917984+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//dash/av.mp4/manifest.mpd","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:25.4917984+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//dash/av.mp4/init-v1.mp4"}
+{"Time":"2026-11-06T21:27:25.4917984+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//dash/av.mp4/init-v1.mp4","Output":"=== RUN   TestHTTPPlayback//dash/av.mp4/init-v1.mp4\n"}
+{"Time":"2026-11-06T21:27:25.500189+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//dash/av.mp4/init-v1.mp4","Output":"--- PASS: TestHTTPPlayback//dash/av.mp4/init-v1.mp4 (0.01s)\n"}
+{"Time":"2026-11-06T21:27:25.500189+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//dash/av.mp4/init-v1.mp4","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:25.500189+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//dash/av.mp4/fragment-1-v1.m4s"}
+{"Time":"2026-11-06T21:27:25.500189+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//dash/av.mp4/fragment-1-v1.m4s","Output":"=== RUN   TestHTTPPlayback//dash/av.mp4/fragment-1-v1.m4s\n"}
+{"Time":"2026-11-06T21:27:25.5087838+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//dash/av.mp4/fragment-1-v1.m4s","Output":"--- PASS: TestHTTPPlayback//dash/av.mp4/fragment-1-v1.m4s (0.01s)\n"}
+{"Time":"2026-11-06T21:27:25.5094356+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//dash/av.mp4/fragment-1-v1.m4s","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:25.5094356+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hds/av.mp4/manifest.f4m"}
+{"Time":"2026-11-06T21:27:25.5094356+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hds/av.mp4/manifest.f4m","Output":"=== RUN   TestHTTPPlayback//hds/av.mp4/manifest.f4m\n"}
+{"Time":"2026-11-06T21:27:25.5155568+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hds/av.mp4/manifest.f4m","Output":"--- PASS: TestHTTPPlayback//hds/av.mp4/manifest.f4m (0.01s)\n"}
+{"Time":"2026-11-06T21:27:25.5161318+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hds/av.mp4/manifest.f4m","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:25.5161318+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hds/av.mp4/frag-f1-v1-a1-Seg1-Frag1"}
+{"Time":"2026-11-06T21:27:25.5161318+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hds/av.mp4/frag-f1-v1-a1-Seg1-Frag1","Output":"=== RUN   TestHTTPPlayback//hds/av.mp4/frag-f1-v1-a1-Seg1-Frag1\n"}
+{"Time":"2026-11-06T21:27:25.5277681+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hds/av.mp4/frag-f1-v1-a1-Seg1-Frag1","Output":"--- PASS: TestHTTPPlayback//hds/av.mp4/frag-f1-v1-a1-Seg1-Frag1 (0.01s)\n"}
+{"Time":"2026-11-06T21:27:25.5284805+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//hds/av.mp4/frag-f1-v1-a1-Seg1-Frag1","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:25.5284805+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//mss/av.mp4/Manifest"}
+{"Time":"2026-11-06T21:27:25.5284805+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//mss/av.mp4/Manifest","Output":"=== RUN   TestHTTPPlayback//mss/av.mp4/Manifest\n"}
+{"Time":"2026-11-06T21:27:25.5358502+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//mss/av.mp4/Manifest","Output":"--- PASS: TestHTTPPlayback//mss/av.mp4/Manifest (0.01s)\n"}
+{"Time":"2026-11-06T21:27:25.5358502+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//mss/av.mp4/Manifest","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:25.5358502+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//mp4/av.mp4"}
+{"Time":"2026-11-06T21:27:25.5358502+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//mp4/av.mp4","Output":"=== RUN   TestHTTPPlayback//mp4/av.mp4\n"}
+{"Time":"2026-11-06T21:27:25.561294+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//mp4/av.mp4","Output":"--- PASS: TestHTTPPlayback//mp4/av.mp4 (0.03s)\n"}
+{"Time":"2026-11-06T21:27:25.561294+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback//mp4/av.mp4","Elapsed":0.03}
+{"Time":"2026-11-06T21:27:25.7418492+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestHLSID3AndAlignPTS","Output":"--- PASS: TestHLSID3AndAlignPTS (0.68s)\n"}
+{"Time":"2026-11-06T21:27:25.7418492+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestHLSID3AndAlignPTS","Elapsed":0.68}
+{"Time":"2026-11-06T21:27:25.7418492+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestManifestProtocolControls"}
+{"Time":"2026-11-06T21:27:25.7418492+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestManifestProtocolControls","Output":"=== RUN   TestManifestProtocolControls\n"}
+{"Time":"2026-11-06T21:27:25.7418492+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestManifestProtocolControls","Output":"--- PASS: TestManifestProtocolControls (0.00s)\n"}
+{"Time":"2026-11-06T21:27:25.7418492+07:00","Action":"pass","Package":"go-vod/internal/packager","Test":"TestManifestProtocolControls","Elapsed":0}
+{"Time":"2026-11-06T21:27:25.7418492+07:00","Action":"run","Package":"go-vod/internal/packager","Test":"TestSampleAESCiphertextMatchesC"}
+{"Time":"2026-11-06T21:27:25.7418492+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestSampleAESCiphertextMatchesC","Output":"=== RUN   TestSampleAESCiphertextMatchesC\n"}
+{"Time":"2026-11-06T21:27:25.7418492+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestSampleAESCiphertextMatchesC","Output":"    sampleaes_oracle_test.go:77: set GO_VOD_SAMPLEAES_ORACLE to local C sample-aes location\n"}
+{"Time":"2026-11-06T21:27:25.7418492+07:00","Action":"output","Package":"go-vod/internal/packager","Test":"TestSampleAESCiphertextMatchesC","Output":"--- SKIP: TestSampleAESCiphertextMatchesC (0.00s)\n"}
+{"Time":"2026-11-06T21:27:25.7418492+07:00","Action":"skip","Package":"go-vod/internal/packager","Test":"TestSampleAESCiphertextMatchesC","Elapsed":0}
+{"Time":"2026-11-06T21:27:25.7418492+07:00","Action":"output","Package":"go-vod/internal/packager","Output":"PASS\n"}
+{"Time":"2026-11-06T21:27:25.7509909+07:00","Action":"output","Package":"go-vod/internal/packager","Output":"ok  \tgo-vod/internal/packager\t8.856s\n"}
+{"Time":"2026-11-06T21:27:25.7509909+07:00","Action":"pass","Package":"go-vod/internal/packager","Elapsed":8.856}
+{"Time":"2026-11-06T21:27:26.7239987+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback","Output":"--- PASS: TestHTTPPlayback (1.66s)\n"}
+{"Time":"2026-11-06T21:27:26.7239987+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHTTPPlayback","Elapsed":1.66}
+{"Time":"2026-11-06T21:27:26.7239987+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHTTPMappedRemoteAndAES"}
+{"Time":"2026-11-06T21:27:26.7239987+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPMappedRemoteAndAES","Output":"=== RUN   TestHTTPMappedRemoteAndAES\n"}
+{"Time":"2026-11-06T21:27:27.211192+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPMappedRemoteAndAES","Output":"--- PASS: TestHTTPMappedRemoteAndAES (0.49s)\n"}
+{"Time":"2026-11-06T21:27:27.2117618+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHTTPMappedRemoteAndAES","Elapsed":0.49}
+{"Time":"2026-11-06T21:27:27.2117618+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestHTTPfMP4AndTransforms"}
+{"Time":"2026-11-06T21:27:27.2117618+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPfMP4AndTransforms","Output":"=== RUN   TestHTTPfMP4AndTransforms\n"}
+{"Time":"2026-11-06T21:27:28.0995671+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestHTTPfMP4AndTransforms","Output":"--- PASS: TestHTTPfMP4AndTransforms (0.89s)\n"}
+{"Time":"2026-11-06T21:27:28.0995671+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestHTTPfMP4AndTransforms","Elapsed":0.89}
+{"Time":"2026-11-06T21:27:28.0995671+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestUnknownMediaAndMethods"}
+{"Time":"2026-11-06T21:27:28.0995671+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestUnknownMediaAndMethods","Output":"=== RUN   TestUnknownMediaAndMethods\n"}
+{"Time":"2026-11-06T21:27:28.1064614+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestUnknownMediaAndMethods","Output":"--- PASS: TestUnknownMediaAndMethods (0.01s)\n"}
+{"Time":"2026-11-06T21:27:28.1064614+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestUnknownMediaAndMethods","Elapsed":0.01}
+{"Time":"2026-11-06T21:27:28.1064614+07:00","Action":"run","Package":"go-vod/internal/handlers","Test":"TestConfiguredURLGrammar"}
+{"Time":"2026-11-06T21:27:28.1064614+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestConfiguredURLGrammar","Output":"=== RUN   TestConfiguredURLGrammar\n"}
+{"Time":"2026-11-06T21:27:28.3505222+07:00","Action":"output","Package":"go-vod/internal/handlers","Test":"TestConfiguredURLGrammar","Output":"--- PASS: TestConfiguredURLGrammar (0.24s)\n"}
+{"Time":"2026-11-06T21:27:28.3505222+07:00","Action":"pass","Package":"go-vod/internal/handlers","Test":"TestConfiguredURLGrammar","Elapsed":0.24}
+{"Time":"2026-11-06T21:27:28.3505222+07:00","Action":"output","Package":"go-vod/internal/handlers","Output":"PASS\n"}
+{"Time":"2026-11-06T21:27:28.3567109+07:00","Action":"output","Package":"go-vod/internal/handlers","Output":"ok  \tgo-vod/internal/handlers\t11.463s\n"}
+{"Time":"2026-11-06T21:27:28.3567109+07:00","Action":"pass","Package":"go-vod/internal/handlers","Elapsed":11.463}

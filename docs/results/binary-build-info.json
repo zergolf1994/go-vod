@@ -1,0 +1,122 @@
+[
+  {
+    "sha256": "7a963160e3e10f7007b68fa7d4a8f66c11763f30257390b21ba6ca139064b0d5",
+    "arch": "amd64",
+    "os": "linux",
+    "info": [
+      ".build\\go-vod-0.1.0-dev-linux-amd64\\go-vod: go1.25.5",
+      "\tpath\tgo-vod/cmd",
+      "\tmod\tgo-vod\t(devel)\t",
+      "\tdep\tgithub.com/Eyevinn/mp4ff\tv0.58.0\th1:cgBH/IQSQdKHfecwApmk3vIMgbUbIXR+X7KXXGKOb0w=",
+      "\tdep\tgithub.com/asticode/go-astikit\tv0.30.0\th1:DkBkRQRIxYcknlaU7W7ksNfn4gMFsB0tqMJflxkRsZA=",
+      "\tdep\tgithub.com/asticode/go-astits\tv1.17.0\th1:KrDxalNhZ/GJkbgVweD5xxCA9XoaW7tHuFiJB/sAZxs=",
+      "\tbuild\t-buildmode=exe",
+      "\tbuild\t-compiler=gc",
+      "\tbuild\t-trimpath=true",
+      "\tbuild\tCGO_ENABLED=0",
+      "\tbuild\tGOARCH=amd64",
+      "\tbuild\tGOOS=linux",
+      "\tbuild\tGOAMD64=v1"
+    ]
+  },
+  {
+    "sha256": "4c8317a8ec1fdab5ed2ec2e549ee99db0b49d1e6446fb201c101fa1373a849e5",
+    "arch": "arm64",
+    "os": "linux",
+    "info": [
+      ".build\\go-vod-0.1.0-dev-linux-arm64\\go-vod: go1.25.5",
+      "\tpath\tgo-vod/cmd",
+      "\tmod\tgo-vod\t(devel)\t",
+      "\tdep\tgithub.com/Eyevinn/mp4ff\tv0.58.0\th1:cgBH/IQSQdKHfecwApmk3vIMgbUbIXR+X7KXXGKOb0w=",
+      "\tdep\tgithub.com/asticode/go-astikit\tv0.30.0\th1:DkBkRQRIxYcknlaU7W7ksNfn4gMFsB0tqMJflxkRsZA=",
+      "\tdep\tgithub.com/asticode/go-astits\tv1.17.0\th1:KrDxalNhZ/GJkbgVweD5xxCA9XoaW7tHuFiJB/sAZxs=",
+      "\tbuild\t-buildmode=exe",
+      "\tbuild\t-compiler=gc",
+      "\tbuild\t-trimpath=true",
+      "\tbuild\tCGO_ENABLED=0",
+      "\tbuild\tGOARCH=arm64",
+      "\tbuild\tGOOS=linux",
+      "\tbuild\tGOARM64=v8.0"
+    ]
+  },
+  {
+    "sha256": "1e674011279d6f891956de3836e106fb5556643d96f0ced0d4d31064852af77b",
+    "arch": "amd64",
+    "os": "windows",
+    "info": [
+      ".build\\go-vod-0.1.0-dev-windows-amd64\\go-vod.exe: go1.25.5",
+      "\tpath\tgo-vod/cmd",
+      "\tmod\tgo-vod\t(devel)\t",
+      "\tdep\tgithub.com/Eyevinn/mp4ff\tv0.58.0\th1:cgBH/IQSQdKHfecwApmk3vIMgbUbIXR+X7KXXGKOb0w=",
+      "\tdep\tgithub.com/asticode/go-astikit\tv0.30.0\th1:DkBkRQRIxYcknlaU7W7ksNfn4gMFsB0tqMJflxkRsZA=",
+      "\tdep\tgithub.com/asticode/go-astits\tv1.17.0\th1:KrDxalNhZ/GJkbgVweD5xxCA9XoaW7tHuFiJB/sAZxs=",
+      "\tbuild\t-buildmode=exe",
+      "\tbuild\t-compiler=gc",
+      "\tbuild\t-trimpath=true",
+      "\tbuild\tCGO_ENABLED=0",
+      "\tbuild\tGOARCH=amd64",
+      "\tbuild\tGOOS=windows",
+      "\tbuild\tGOAMD64=v1"
+    ]
+  },
+  {
+    "sha256": "a300c100b84e7fc94b1751e6c2e63b4dbebe1ef9a168f7dc5b864e49e90dc78a",
+    "arch": "arm64",
+    "os": "windows",
+    "info": [
+      ".build\\go-vod-0.1.0-dev-windows-arm64\\go-vod.exe: go1.25.5",
+      "\tpath\tgo-vod/cmd",
+      "\tmod\tgo-vod\t(devel)\t",
+      "\tdep\tgithub.com/Eyevinn/mp4ff\tv0.58.0\th1:cgBH/IQSQdKHfecwApmk3vIMgbUbIXR+X7KXXGKOb0w=",
+      "\tdep\tgithub.com/asticode/go-astikit\tv0.30.0\th1:DkBkRQRIxYcknlaU7W7ksNfn4gMFsB0tqMJflxkRsZA=",
+      "\tdep\tgithub.com/asticode/go-astits\tv1.17.0\th1:KrDxalNhZ/GJkbgVweD5xxCA9XoaW7tHuFiJB/sAZxs=",
+      "\tbuild\t-buildmode=exe",
+      "\tbuild\t-compiler=gc",
+      "\tbuild\t-trimpath=true",
+      "\tbuild\tCGO_ENABLED=0",
+      "\tbuild\tGOARCH=arm64",
+      "\tbuild\tGOOS=windows",
+      "\tbuild\tGOARM64=v8.0"
+    ]
+  },
+  {
+    "sha256": "dbe4ce90f88957f6d885ffe13c0c15a8c5ff022fbb5c3c716c24ce7c60e86a67",
+    "arch": "amd64",
+    "os": "darwin",
+    "info": [
+      ".build\\go-vod-0.1.0-dev-darwin-amd64\\go-vod: go1.25.5",
+      "\tpath\tgo-vod/cmd",
+      "\tmod\tgo-vod\t(devel)\t",
+      "\tdep\tgithub.com/Eyevinn/mp4ff\tv0.58.0\th1:cgBH/IQSQdKHfecwApmk3vIMgbUbIXR+X7KXXGKOb0w=",
+      "\tdep\tgithub.com/asticode/go-astikit\tv0.30.0\th1:DkBkRQRIxYcknlaU7W7ksNfn4gMFsB0tqMJflxkRsZA=",
+      "\tdep\tgithub.com/asticode/go-astits\tv1.17.0\th1:KrDxalNhZ/GJkbgVweD5xxCA9XoaW7tHuFiJB/sAZxs=",
+      "\tbuild\t-buildmode=exe",
+      "\tbuild\t-compiler=gc",
+      "\tbuild\t-trimpath=true",
+      "\tbuild\tCGO_ENABLED=0",
+      "\tbuild\tGOARCH=amd64",
+      "\tbuild\tGOOS=darwin",
+      "\tbuild\tGOAMD64=v1"
+    ]
+  },
+  {
+    "sha256": "6bee47fe139348602cf96a76c30418f662b22eedb19d184b59738bba0df10939",
+    "arch": "arm64",
+    "os": "darwin",
+    "info": [
+      ".build\\go-vod-0.1.0-dev-darwin-arm64\\go-vod: go1.25.5",
+      "\tpath\tgo-vod/cmd",
+      "\tmod\tgo-vod\t(devel)\t",
+      "\tdep\tgithub.com/Eyevinn/mp4ff\tv0.58.0\th1:cgBH/IQSQdKHfecwApmk3vIMgbUbIXR+X7KXXGKOb0w=",
+      "\tdep\tgithub.com/asticode/go-astikit\tv0.30.0\th1:DkBkRQRIxYcknlaU7W7ksNfn4gMFsB0tqMJflxkRsZA=",
+      "\tdep\tgithub.com/asticode/go-astits\tv1.17.0\th1:KrDxalNhZ/GJkbgVweD5xxCA9XoaW7tHuFiJB/sAZxs=",
+      "\tbuild\t-buildmode=exe",
+      "\tbuild\t-compiler=gc",
+      "\tbuild\t-trimpath=true",
+      "\tbuild\tCGO_ENABLED=0",
+      "\tbuild\tGOARCH=arm64",
+      "\tbuild\tGOOS=darwin",
+      "\tbuild\tGOARM64=v8.0"
+    ]
+  }
+]

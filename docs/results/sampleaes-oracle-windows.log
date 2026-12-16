@@ -1,0 +1,5 @@
+=== RUN   TestSampleAESCiphertextMatchesC
+    sampleaes_oracle_test.go:157: full segment [0,2000)ms: compared 50/50 Go and 50 C AVC NALs; compared 94/94 Go and 94 C AAC frames; ciphertext matches
+--- PASS: TestSampleAESCiphertextMatchesC (0.01s)
+PASS
+ok  	go-vod/internal/packager	1.280s
